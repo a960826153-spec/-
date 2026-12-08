@@ -25,6 +25,19 @@ def bucket_events(s3):
     return {key: result[key] for key in NOTIFICATION_TYPES if key in result}
 
 
+def same_binding(actual, expected):
+    def filters(binding):
+        rules = binding.get("Filter", {}).get("Key", {}).get("FilterRules", [])
+        return sorted((rule["Name"].lower(), rule["Value"]) for rule in rules)
+
+    return (
+        actual.get("Id") == expected["Id"]
+        and actual.get("LambdaFunctionArn") == expected["LambdaFunctionArn"]
+        and sorted(actual.get("Events", [])) == sorted(expected["Events"])
+        and filters(actual) == filters(expected)
+    )
+
+
 def function_archive():
     buffer = BytesIO()
     with ZipFile(buffer, "w") as package:
@@ -94,12 +107,13 @@ def deploy(session, role_arn):
                                           {"Name": "suffix", "Value": ".pdf"}]}},
     }
     prior = initial.get("LambdaFunctionConfigurations", [])
-    if binding not in prior:
+    if not any(same_binding(item, binding) for item in prior):
         if any(item["Id"] == NOTIFICATION for item in prior):
             raise RuntimeError("The existing notification has different settings.")
         updated = {**initial, "LambdaFunctionConfigurations": [*prior, binding]}
         s3.put_bucket_notification_configuration(Bucket=BUCKET, NotificationConfiguration=updated)
-    if binding not in bucket_events(s3).get("LambdaFunctionConfigurations", []):
+    if not any(same_binding(item, binding) for item in
+               bucket_events(s3).get("LambdaFunctionConfigurations", [])):
         raise RuntimeError("The new trigger was not found during read-back.")
     print(json.dumps({"function": NAME, "region": REGION, "prefix": INPUT,
                       "log_retention_days": 14, "notifications_before": initial,

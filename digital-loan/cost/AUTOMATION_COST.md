@@ -6,16 +6,16 @@
 | --- | --- | ---: |
 | Textract DetectDocumentText | 1,000 頁 × 0.0015 | 1.5000 |
 | Lambda 請求 | 1,000 × 0.20／百萬次 | 0.0002 |
-| Lambda 運算 | 1,000 × 0.25 GB × 1 秒 × 0.0000166667／GB 秒 | 0.0042 |
+| Lambda 運算 | 1,000 × 0.25 GB × 4.097 秒 × 0.0000166667／GB 秒 | 0.0171 |
 | S3 Standard 儲存 | 原始檔、結果、覆核共 1 GB 月 × 0.023 | 0.0230 |
 | S3 PUT | 4,000 次 × 0.005／千次，含上傳、占位、完成與覆核 | 0.0200 |
 | S3 GET／HEAD | 5,000 次 × 0.0004／千次 | 0.0020 |
 | S3 LIST | 100 次 × 0.005／千次 | 0.0005 |
 | CloudWatch Logs | 每月 0.01 GB 寫入 × 0.50，另估 14 天儲存 | 0.0051 |
-| **合計** | **日常 DetectDocumentText 流程** | **約 1.56** |
+| **合計** | **日常 DetectDocumentText 流程** | **約 1.57** |
 
-若額外對 1,000 頁全部執行一次 `LAYOUT`，按 0.004 美元／頁加計 4.00 美元，每月約 5.56 美元。比較實驗的 20 頁 `LAYOUT` 約 0.08 美元，兩份自動化試件約增加 0.003 美元 Textract 費用，另有少量 S3、Lambda 與日誌費用。
+若額外對 1,000 頁全部執行一次 `LAYOUT`，按 0.004 美元／頁加計 4.00 美元，每月約 5.57 美元。比較實驗的 20 頁 `LAYOUT` 約 0.08 美元，兩份自動化試件約增加 0.003 美元 Textract 費用，另有少量 S3、Lambda 與日誌費用。
 
-這是隔離演示流程的邊際成本。期中 DynamoDB 資料表的既有費用、跨區傳輸、額外重試、S3 物件逐月累積與啟用完整 CloudTrail 資料事件均需另計。1 秒 Lambda 運行時間為試算假設，部署後用 CloudWatch `Billed Duration` 更新。舊版 `FORMS` US$50／月留作期中基準。
+這是隔離演示流程的邊際成本。期中 DynamoDB 資料表的既有費用、跨區傳輸、額外重試、S3 物件逐月累積與啟用完整 CloudTrail 資料事件均需另計。Lambda 採兩次 CloudWatch `Billed Duration` 的平均值（4,161 ms 和 4,033 ms），以 256 MB 計費。舊版 `FORMS` US$50／月留作期中基準。
 
 Textract 價格已透過 AWS Price List 核對，使用 2026 年 11 月 18 日發布的美東維吉尼亞北部價目。對應項目為 `USE1-SyncTextPagesProcessed`、`USE1-SyncLayoutPagesProcessed` 的首個用量級距。 [AWS us-east-1 Textract 牌價資料](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonTextract/current/us-east-1/index.json) · [Lambda 定價](https://aws.amazon.com/lambda/pricing/) · [S3 定價](https://aws.amazon.com/s3/pricing/) · [CloudWatch Logs 定價](https://aws.amazon.com/cloudwatch/pricing/)

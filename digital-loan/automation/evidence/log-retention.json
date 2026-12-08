@@ -1,0 +1,6 @@
+[
+    {
+        "Name": "/aws/lambda/team14-ocr-automation",
+        "Retention": 14
+    }
+]

@@ -8,6 +8,7 @@ AUTOMATION = Path(__file__).resolve().parents[1] / "automation"
 sys.path.insert(0, str(AUTOMATION))
 from lambda_handler import AUDIT, BUCKET, INPUT, PROCESSED, process
 from review import log_review
+from deploy import same_binding
 
 
 class AwsError(Exception):
@@ -68,6 +69,19 @@ class AutomationTests(unittest.TestCase):
         self.assertEqual(audit["result_etag"], "result")
         self.assertEqual(self.s3.put_object.call_args.kwargs["IfNoneMatch"], "*")
         self.assertEqual(self.s3.put_object.call_args.kwargs["Key"], AUDIT + "a" * 64 + ".json")
+
+    def test_s3_trigger_readback_normalizes_filter_case_and_order(self):
+        config = {"Id": "s3-trigger", "LambdaFunctionArn": "arn:example",
+                  "Events": ["s3:ObjectCreated:*"]}
+        request = {**config, "Filter": {"Key": {"FilterRules": [
+            {"Name": "prefix", "Value": INPUT}, {"Name": "suffix", "Value": ".pdf"},
+        ]}}}
+        response = {**config, "Filter": {"Key": {"FilterRules": [
+            {"Name": "Suffix", "Value": ".pdf"}, {"Name": "Prefix", "Value": INPUT},
+        ]}}}
+        self.assertTrue(same_binding(response, request))
+        response["Filter"]["Key"]["FilterRules"][0]["Value"] = ".png"
+        self.assertFalse(same_binding(response, request))
 
 
 if __name__ == "__main__":

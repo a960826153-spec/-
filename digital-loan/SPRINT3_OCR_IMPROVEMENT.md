@@ -12,8 +12,8 @@
 | 新版解析與分流 | 16 個離線測試通過，包含 20 份文件的標準答案驗證 |
 | 繁中與 20 份 OCR 結果 | 20／20 成功處理，首輪欄位正確率 91.45% |
 | 修正後欄位解析 | 重用同一批 AWS 回應離線重算，欄位正確率 97.44% |
-| LAYOUT | 入口已實作，AWS 比較待測 |
-| 自動化 | Lambda、人工覆核介面、完整稽核治理列為後續工作 |
+| LAYOUT | AWS 比較已完成，20／20 成功，114／117（97.44%） |
+| 自動化 | Lambda、S3 事件、CloudShell 覆核及 S3 稽核已驗收，詳見 [AWS 部署報告](AWS_DEPLOYMENT_REPORT.md) |
 
 ## 實際測試結果
 
@@ -39,7 +39,7 @@
 | 模式 | 用途 | AWS 官方列出的語言範圍 |
 | --- | --- | --- |
 | `DetectDocumentText` | 優先測試，擷取 LINE 與 WORD | 包含印刷繁體中文 |
-| `AnalyzeDocument LAYOUT` | 待測的版面比較模式，欄位評估使用 LINE | 包含印刷繁體中文 |
+| `AnalyzeDocument LAYOUT` | 已實測的版面比較模式，欄位評估使用 LINE | 包含印刷繁體中文 |
 | `AnalyzeDocument FORMS` | 原版的 key-value 表單辨識 | 英、法、德、義、葡、西 |
 
 `DetectDocumentText` 和 `AnalyzeDocument` 在 `us-east-1` 可用。同步 PDF 使用同區域 S3 物件、單頁、無密碼且非 XFA。服務配額頁列同步上限 10 MB，API 的 `Document` 型別頁另列 S3 物件 5 MB。本計畫保守採用 5 MB。繁中測試使用印刷字型。 [語言支援](https://docs.aws.amazon.com/textract/latest/dg/supported-languages.html) · [同步處理](https://docs.aws.amazon.com/textract/latest/dg/sync.html) · [文件配額](https://docs.aws.amazon.com/textract/latest/dg/limits-document.html) · [輸入格式](https://docs.aws.amazon.com/textract/latest/APIReference/API_Document.html) · [區域與 API](https://docs.aws.amazon.com/general/latest/gr/textract.html)

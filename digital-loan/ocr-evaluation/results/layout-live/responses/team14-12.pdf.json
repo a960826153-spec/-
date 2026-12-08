@@ -1,0 +1,278 @@
+{
+  "api_success": true,
+  "mode": "layout",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-12.pdf",
+  "elapsed_ms": 1454.47,
+  "request_id": "675cb7f5-de3a-4135-aee5-bcddca4b85e8",
+  "model_version": "1.0",
+  "line_count": 12,
+  "lines": [
+    {
+      "order": 1,
+      "text": "Synthetic Loan Application",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.08726061880588531,
+      "left": 0.10246823728084564
+    },
+    {
+      "order": 2,
+      "text": "Team 14",
+      "confidence": 99.84056091308594,
+      "page": 1,
+      "top": 0.14518515765666962,
+      "left": 0.10045580565929413
+    },
+    {
+      "order": 3,
+      "text": "I",
+      "confidence": 44.255123138427734,
+      "page": 1,
+      "top": 0.14461727440357208,
+      "left": 0.18769608438014984
+    },
+    {
+      "order": 4,
+      "text": "OCR fixture only",
+      "confidence": 99.97342681884766,
+      "page": 1,
+      "top": 0.144547238945961,
+      "left": 0.19740030169487
+    },
+    {
+      "order": 5,
+      "text": "Application ID: T14-SYN-012",
+      "confidence": 99.94685363769531,
+      "page": 1,
+      "top": 0.22780025005340576,
+      "left": 0.1009053960442543
+    },
+    {
+      "order": 6,
+      "text": "Applicant Name: Fictional Applicant L",
+      "confidence": 99.96826934814453,
+      "page": 1,
+      "top": 0.28577080368995667,
+      "left": 0.10073535889387131
+    },
+    {
+      "order": 7,
+      "text": "Monthly Income: 57,000",
+      "confidence": 99.97342681884766,
+      "page": 1,
+      "top": 0.3441832661628723,
+      "left": 0.10285286605358124
+    },
+    {
+      "order": 8,
+      "text": "Monthly Expenses: 28,000",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.4021618664264679,
+      "left": 0.10291411727666855
+    },
+    {
+      "order": 9,
+      "text": "Loan Amount: 282,000",
+      "confidence": 99.97342681884766,
+      "page": 1,
+      "top": 0.4607241749763489,
+      "left": 0.1027841791510582
+    },
+    {
+      "order": 10,
+      "text": "Fictional data",
+      "confidence": 99.90563201904297,
+      "page": 1,
+      "top": 0.9056988954544067,
+      "left": 0.1019955575466156
+    },
+    {
+      "order": 11,
+      "text": "I",
+      "confidence": 42.861228942871094,
+      "page": 1,
+      "top": 0.9057715535163879,
+      "left": 0.22270254790782928
+    },
+    {
+      "order": 12,
+      "text": "No real customer information",
+      "confidence": 99.97010040283203,
+      "page": 1,
+      "top": 0.9057381749153137,
+      "left": 0.2318485677242279
+    }
+  ],
+  "parse_line_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "result": {
+    "status": "NEEDS_SUPPLEMENT",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-012",
+        "value": "T14-SYN-012",
+        "confidence": 99.94685363769531,
+        "sources": [
+          5
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "Fictional Applicant L",
+        "value": "Fictional Applicant L",
+        "confidence": 99.96826934814453,
+        "sources": [
+          6
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "57,000",
+        "value": "57000",
+        "confidence": 99.97342681884766,
+        "sources": [
+          7
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "28,000",
+        "value": "28000",
+        "confidence": 99.96014404296875,
+        "sources": [
+          8
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "282,000",
+        "value": "282000",
+        "confidence": 99.97342681884766,
+        "sources": [
+          9
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": null,
+        "value": null,
+        "confidence": null,
+        "sources": []
+      }
+    },
+    "issues": [
+      {
+        "code": "missing_field",
+        "field": "loan_term"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "id": "69d4375704b3413690f5f8f05efbabe3",
+      "type": "LAYOUT_TITLE",
+      "confidence": 86.28463745117188,
+      "page": 1,
+      "related_ids": [
+        "4369eef7-b515-44ff-9f14-d97a3efe5527"
+      ]
+    },
+    {
+      "id": "4ae34cb112bb4babbc6dbf45bd3d9936",
+      "type": "LAYOUT_TEXT",
+      "confidence": 84.13648986816406,
+      "page": 1,
+      "related_ids": [
+        "b10589b3-703b-4eda-bfb8-3648040a5981",
+        "cb82c178-d273-4021-b3bf-74b1dc0e2704",
+        "5df767df-5c72-4c96-b00a-e167b8b9ceec"
+      ]
+    },
+    {
+      "id": "42d4cfb4fe7a4cdda40510f7f6c709a0",
+      "type": "LAYOUT_TEXT",
+      "confidence": 87.3041000366211,
+      "page": 1,
+      "related_ids": [
+        "9914c09a-b204-4c4c-8349-1c7d87d40fac"
+      ]
+    },
+    {
+      "id": "8271a79b815c4c938475cf2dbe79df5c",
+      "type": "LAYOUT_TEXT",
+      "confidence": 88.2795181274414,
+      "page": 1,
+      "related_ids": [
+        "b2b673c3-b7a4-4765-9bda-5a3d9419ad43"
+      ]
+    },
+    {
+      "id": "1c273ac9029f492da4e077c37ebd115b",
+      "type": "LAYOUT_TEXT",
+      "confidence": 87.4567642211914,
+      "page": 1,
+      "related_ids": [
+        "0e7ff02f-032b-46d8-8706-9f81b1ee180b"
+      ]
+    },
+    {
+      "id": "1d61a33f52e04cca9f6c690f4b8a3124",
+      "type": "LAYOUT_TEXT",
+      "confidence": 87.96794128417969,
+      "page": 1,
+      "related_ids": [
+        "03447757-0df9-41d9-866c-eb1c48283d9a"
+      ]
+    },
+    {
+      "id": "6e36d720dde94ce0afac0a4a4268a86e",
+      "type": "LAYOUT_TEXT",
+      "confidence": 86.42113494873047,
+      "page": 1,
+      "related_ids": [
+        "53d692b2-af9d-49a6-9878-85d42bdb1530"
+      ]
+    },
+    {
+      "id": "871dbd3316d04d3dbbe6a9f7b8f3fd3c",
+      "type": "LAYOUT_FOOTER",
+      "confidence": 91.35514831542969,
+      "page": 1,
+      "related_ids": [
+        "e1c9e91c-e0f8-47ce-8409-7a0eddf35c1f"
+      ]
+    },
+    {
+      "id": "26f5c0f338704ae68d1aaa7682a10f6f",
+      "type": "LAYOUT_TEXT",
+      "confidence": 27.9541015625,
+      "page": 1,
+      "related_ids": [
+        "ab3ce112-c40f-4f07-b468-04e06515a61f"
+      ]
+    },
+    {
+      "id": "516f6b52f9364cf1a863bddf1478b5c7",
+      "type": "LAYOUT_FOOTER",
+      "confidence": 91.04914855957031,
+      "page": 1,
+      "related_ids": [
+        "8013563f-45d1-4c1d-b948-15ec002d91b5"
+      ]
+    }
+  ]
+}

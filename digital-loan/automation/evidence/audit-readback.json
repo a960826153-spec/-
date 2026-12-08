@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "6841897c6cbd83faff2298afa3a07ffb83f42adfddda82952520a17cf0629941",
+    "action": "FIELDS_CHECKED",
+    "note": "虛構試件驗收：六欄與標準答案一致；姓名信心低，已核對原件。",
+    "reviewed_by": "sha256:20164cba6a56164d",
+    "reviewed_utc": "2026-12-08T07:48:55.493669+00:00",
+    "result_etag": "db46cd85549314ad02af2ad159f0dbc4",
+    "source": "raw/team14-automation/team14-01-eed7cf6cbf.pdf",
+    "ocr_status": "NEEDS_REVIEW",
+    "result_etag_verified": true,
+    "audit_encryption": "AES256"
+  },
+  {
+    "case_id": "8c79f1adf39f1882deb054219e60a2070a1224ac76ae2f36af4c27a134fa44f3",
+    "action": "SUPPLEMENT_REQUESTED",
+    "note": "虛構試件驗收：原件缺少每月收入，確認補件分流。",
+    "reviewed_by": "sha256:20164cba6a56164d",
+    "reviewed_utc": "2026-12-08T07:48:56.042397+00:00",
+    "result_etag": "8c47a6f853f088dc94d932babd004e8e",
+    "source": "raw/team14-automation/team14-11-eed7cf6cbf.pdf",
+    "ocr_status": "NEEDS_SUPPLEMENT",
+    "result_etag_verified": true,
+    "audit_encryption": "AES256"
+  }
+]

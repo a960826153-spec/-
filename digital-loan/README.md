@@ -6,6 +6,8 @@
 
 Sprint 3 程式為 `ocr_v2.py`，`app.py` 提供原始 `FORMS` MVP 重現。AWS 指令、低信心覆核、補件分流、評估分工與結果詳見 [Sprint 3 技術修正](SPRINT3_OCR_IMPROVEMENT.md)。 [AWS 架構圖](architecture/sprint3-aws.png)
 
+後續已完成 20 份 LAYOUT 比較，以及 S3 自動觸發、Lambda、人工覆核與稽核驗收。 [AWS 部署報告](AWS_DEPLOYMENT_REPORT.md) · [部署架構圖](architecture/team14-aws-deployed.png)
+
 ## 1. 專題介紹
 
 ### 專題名稱
