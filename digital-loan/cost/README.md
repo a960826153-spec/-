@@ -8,6 +8,8 @@
 
 ## 二、每月使用量假設
 
+以下保留期中 FORMS 情境。新版可參閱 [OCR 自動化成本試算](AUTOMATION_COST.md)。
+
 - 申貸文件：1,000 份單頁 PDF
 - Amazon S3：1 GB 儲存、1,000 次上傳、1,000 次讀取
 - Amazon Textract：1,000 頁 Forms 分析

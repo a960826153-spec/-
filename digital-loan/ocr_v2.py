@@ -243,8 +243,10 @@ def parse_lines(lines, threshold=CONFIDENCE):
     return result, [line.order for line in reading_order]
 
 
-def call_textract(client, bucket, key, mode="detect", threshold=CONFIDENCE):
+def call_textract(client, bucket, key, mode="detect", threshold=CONFIDENCE, *, version=None):
     source = {"S3Object": {"Bucket": bucket, "Name": key}}
+    if version:
+        source["S3Object"]["Version"] = version
     if mode == "detect":
         operation = client.detect_document_text
         options = {}
@@ -262,7 +264,7 @@ def call_textract(client, bucket, key, mode="detect", threshold=CONFIDENCE):
     lines = extract_lines(response)
     result, reading_order = parse_lines(lines, threshold)
     metadata = response.get("ResponseMetadata", {})
-    return {
+    report = {
         "api_success": True, "mode": mode, "bucket": bucket, "key": key,
         "elapsed_ms": elapsed, "request_id": metadata.get("RequestId"),
         "model_version": response.get(version_key), "line_count": len(lines),
@@ -270,6 +272,16 @@ def call_textract(client, bucket, key, mode="detect", threshold=CONFIDENCE):
         "parse_line_order": reading_order,
         "result": result,
     }
+    if mode == "layout":
+        report["layout"] = [
+            {"id": block.get("Id"), "type": block["BlockType"],
+             "confidence": block.get("Confidence"), "page": block.get("Page", 1),
+             "related_ids": [item for relation in block.get("Relationships", [])
+                             for item in relation.get("Ids", [])]}
+            for block in response.get("Blocks", [])
+            if block.get("BlockType", "").startswith("LAYOUT_")
+        ]
+    return report
 
 
 def describe_error(exc):

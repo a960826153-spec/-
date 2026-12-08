@@ -118,6 +118,8 @@ class TextractTests(unittest.TestCase):
         client = Mock()
         response = {"Blocks": [
             {"BlockType": "PAGE"},
+            {"BlockType": "LAYOUT_TEXT", "Id": "layout-block", "Confidence": 99,
+             "Relationships": [{"Type": "CHILD", "Ids": ["text-line"]}]},
             {"BlockType": "LINE", "Text": "50,000", "Confidence": 92.5,
              "Geometry": {"BoundingBox": {"Top": 0.301, "Left": 0.51}}},
             {"BlockType": "WORD", "Text": "ignored"},
@@ -135,6 +137,7 @@ class TextractTests(unittest.TestCase):
                 self.assertEqual(got["lines"][0]["text"], "50,000")
                 self.assertEqual(got["parse_line_order"], [2, 1])
                 self.assertEqual(got["result"]["fields"]["monthly_income"]["confidence"], 90)
+        self.assertEqual(got["layout"][0]["related_ids"], ["text-line"])
         client.detect_document_text.assert_called_once_with(Document=source)
         client.analyze_document.assert_called_once_with(Document=source, FeatureTypes=["LAYOUT"])
 
