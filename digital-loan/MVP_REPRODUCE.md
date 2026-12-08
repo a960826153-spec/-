@@ -408,3 +408,9 @@ DynamoDB verification: PASS
 本次成果證明數位申貸文件辨識與案件建檔原型具備初步技術可行性，可作為後續自動化與正式環境治理設計的基礎。
 
 本次測試不代表已完成全新 AWS 環境部署、正式金融系統建置或實際授信決策。
+
+## 12. Sprint 3｜OCR 與欄位核對重現
+
+2026 年 12 月 8 日在 `us-east-1` 另以 `DetectDocumentText` 測試原始 S3 單頁。API 回傳 22 行，六欄與原始 PDF 一致。新版另以 20 份含繁中及英文的虛構 PDF 評估，首輪欄位正確率為 91.45%（107／117）。S3 合成測試物件使用新前綴，Sprint 3 流程輸出 OCR 與分流證據。
+
+依 [Sprint 3 CloudShell 步驟](SPRINT3_OCR_IMPROVEMENT.md#cloudshell-執行) 重現。原始單頁測試可查 [六欄核對證據](ocr-evaluation/results/single-page/original-field-comparison.json)，合成測試可查 [AWS 首輪回應與報表](ocr-evaluation/results/detect-baseline/)。

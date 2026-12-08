@@ -1,0 +1,164 @@
+{
+  "api_success": true,
+  "mode": "detect",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-09.pdf",
+  "elapsed_ms": 739.59,
+  "request_id": "9237e9a9-edc6-4cfa-b85d-988e60bcd971",
+  "model_version": "1.0",
+  "line_count": 9,
+  "lines": [
+    {
+      "order": 1,
+      "text": "虛構申貸申請表",
+      "confidence": 64.04655456542969,
+      "page": 1,
+      "top": 0.08592993021011353,
+      "left": 0.10132227838039398
+    },
+    {
+      "order": 2,
+      "text": "第 14 組 I 僅供 OCR 評估",
+      "confidence": 97.94446563720703,
+      "page": 1,
+      "top": 0.1444341540336609,
+      "left": 0.10168631374835968
+    },
+    {
+      "order": 3,
+      "text": "申請編號: T14-SYN-009",
+      "confidence": 96.1535415649414,
+      "page": 1,
+      "top": 0.22725705802440643,
+      "left": 0.10336387157440186
+    },
+    {
+      "order": 4,
+      "text": "申請人姓名: 虚構測試員I",
+      "confidence": 67.08585357666016,
+      "page": 1,
+      "top": 0.28470486402511597,
+      "left": 0.10308291018009186
+    },
+    {
+      "order": 5,
+      "text": "每月收入: 新臺幣 54,750 元",
+      "confidence": 95.80496215820312,
+      "page": 1,
+      "top": 0.3434111475944519,
+      "left": 0.10142676532268524
+    },
+    {
+      "order": 6,
+      "text": "每月支出: NT $26,500",
+      "confidence": 87.7024917602539,
+      "page": 1,
+      "top": 0.40119197964668274,
+      "left": 0.10120072960853577
+    },
+    {
+      "order": 7,
+      "text": "申貸金額: 271,500",
+      "confidence": 89.05850982666016,
+      "page": 1,
+      "top": 0.45951876044273376,
+      "left": 0.10374075919389725
+    },
+    {
+      "order": 8,
+      "text": "貸款期限: 3 年",
+      "confidence": 95.97117614746094,
+      "page": 1,
+      "top": 0.5178254246711731,
+      "left": 0.10221763700246811
+    },
+    {
+      "order": 9,
+      "text": "合成資料 I 無真實客戶資訊",
+      "confidence": 96.2204360961914,
+      "page": 1,
+      "top": 0.9052742719650269,
+      "left": 0.10155156254768372
+    }
+  ],
+  "parse_line_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "result": {
+    "status": "NEEDS_REVIEW",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-009",
+        "value": "T14-SYN-009",
+        "confidence": 96.1535415649414,
+        "sources": [
+          3
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "虚構測試員I",
+        "value": "虚構測試員I",
+        "confidence": 67.08585357666016,
+        "sources": [
+          4
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "新臺幣 54,750 元",
+        "value": "54750",
+        "confidence": 95.80496215820312,
+        "sources": [
+          5
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "NT $26,500",
+        "value": null,
+        "confidence": 87.7024917602539,
+        "sources": [
+          6
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "271,500",
+        "value": "271500",
+        "confidence": 89.05850982666016,
+        "sources": [
+          7
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": "3 年",
+        "value": 36,
+        "confidence": 95.97117614746094,
+        "sources": [
+          8
+        ],
+        "alternatives": []
+      }
+    },
+    "issues": [
+      {
+        "code": "low_confidence",
+        "field": "applicant_name"
+      },
+      {
+        "code": "invalid_money",
+        "field": "monthly_expenses"
+      }
+    ]
+  }
+}

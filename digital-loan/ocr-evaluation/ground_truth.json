@@ -1,0 +1,616 @@
+[
+  {
+    "document": "team14-01.pdf",
+    "language": "zh",
+    "scenario": "standard",
+    "expected": {
+      "application_id": "T14-SYN-001",
+      "applicant_name": "虛構測試員A",
+      "monthly_income": "48750",
+      "monthly_expenses": "22500",
+      "loan_amount": "243500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-001",
+      "applicant_name": "虛構測試員A",
+      "monthly_income": "48,750",
+      "monthly_expenses": "22,500",
+      "loan_amount": "243,500",
+      "loan_term": "36 個月"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "134dcce1901b2340fde051ee9bb90a3289145e292b320b5ac1174cd885b3fd91"
+  },
+  {
+    "document": "team14-02.pdf",
+    "language": "en",
+    "scenario": "standard",
+    "expected": {
+      "application_id": "T14-SYN-002",
+      "applicant_name": "Fictional Applicant B",
+      "monthly_income": "49500",
+      "monthly_expenses": "23000",
+      "loan_amount": "247000",
+      "loan_term": 48
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-002",
+      "applicant_name": "Fictional Applicant B",
+      "monthly_income": "49,500",
+      "monthly_expenses": "23,000",
+      "loan_amount": "247,000",
+      "loan_term": "48 months"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "d3bf3195c949942aac40391a1e7f7626fe0e03ae19bd2c670472b12bda2322f9"
+  },
+  {
+    "document": "team14-03.pdf",
+    "language": "zh",
+    "scenario": "shuffled",
+    "expected": {
+      "application_id": "T14-SYN-003",
+      "applicant_name": "虛構測試員C",
+      "monthly_income": "50250",
+      "monthly_expenses": "23500",
+      "loan_amount": "250500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "loan_amount": "250,500",
+      "monthly_income": "50,250",
+      "application_id": "T14-SYN-003",
+      "loan_term": "36 個月",
+      "applicant_name": "虛構測試員C",
+      "monthly_expenses": "23,500"
+    },
+    "present_fields": [
+      "loan_amount",
+      "monthly_income",
+      "application_id",
+      "loan_term",
+      "applicant_name",
+      "monthly_expenses"
+    ],
+    "sha256": "7ac8b6babc693396c805a299fbd55f195621f11b1e9ef47d628f2c9fae40fce6"
+  },
+  {
+    "document": "team14-04.pdf",
+    "language": "en",
+    "scenario": "shuffled",
+    "expected": {
+      "application_id": "T14-SYN-004",
+      "applicant_name": "Fictional Applicant D",
+      "monthly_income": "51000",
+      "monthly_expenses": "24000",
+      "loan_amount": "254000",
+      "loan_term": 48
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "loan_amount": "254,000",
+      "monthly_income": "51,000",
+      "application_id": "T14-SYN-004",
+      "loan_term": "48 months",
+      "applicant_name": "Fictional Applicant D",
+      "monthly_expenses": "24,000"
+    },
+    "present_fields": [
+      "loan_amount",
+      "monthly_income",
+      "application_id",
+      "loan_term",
+      "applicant_name",
+      "monthly_expenses"
+    ],
+    "sha256": "976633688bf42b5122f9b7a97005d36162ddd77cf4760fe0b6e8f609f4d5d432"
+  },
+  {
+    "document": "team14-05.pdf",
+    "language": "zh",
+    "scenario": "label_above",
+    "expected": {
+      "application_id": "T14-SYN-005",
+      "applicant_name": "虛構測試員E",
+      "monthly_income": "51750",
+      "monthly_expenses": "24500",
+      "loan_amount": "257500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-005",
+      "applicant_name": "虛構測試員E",
+      "monthly_income": "51,750",
+      "monthly_expenses": "24,500",
+      "loan_amount": "257,500",
+      "loan_term": "36 個月"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "86475f10ba32445bcbc906a97be08e896b0c30501589e3a031fed1ddc794b709"
+  },
+  {
+    "document": "team14-06.pdf",
+    "language": "en",
+    "scenario": "label_above",
+    "expected": {
+      "application_id": "T14-SYN-006",
+      "applicant_name": "Fictional Applicant F",
+      "monthly_income": "52500",
+      "monthly_expenses": "25000",
+      "loan_amount": "261000",
+      "loan_term": 48
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-006",
+      "applicant_name": "Fictional Applicant F",
+      "monthly_income": "52,500",
+      "monthly_expenses": "25,000",
+      "loan_amount": "261,000",
+      "loan_term": "48 months"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "4d18ad734eab22bbe0e45207c51ef55b881e180186acdffaea1d180a70517b1a"
+  },
+  {
+    "document": "team14-07.pdf",
+    "language": "zh",
+    "scenario": "aligned",
+    "expected": {
+      "application_id": "T14-SYN-007",
+      "applicant_name": "虛構測試員G",
+      "monthly_income": "53250",
+      "monthly_expenses": "25500",
+      "loan_amount": "264500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-007",
+      "applicant_name": "虛構測試員G",
+      "monthly_income": "53,250",
+      "monthly_expenses": "25,500",
+      "loan_amount": "264,500",
+      "loan_term": "36 個月"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "e60f6dfceced2a01056b73a8e873fafca3887f6dba51ffcde3ec26b1e81fc024"
+  },
+  {
+    "document": "team14-08.pdf",
+    "language": "en",
+    "scenario": "aligned",
+    "expected": {
+      "application_id": "T14-SYN-008",
+      "applicant_name": "Fictional Applicant H",
+      "monthly_income": "54000",
+      "monthly_expenses": "26000",
+      "loan_amount": "268000",
+      "loan_term": 48
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-008",
+      "applicant_name": "Fictional Applicant H",
+      "monthly_income": "54,000",
+      "monthly_expenses": "26,000",
+      "loan_amount": "268,000",
+      "loan_term": "48 months"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "a3fa08fcf493102535bca74ba4f6e9f5c77a68cc59fcbf622c28777e25b7b06a"
+  },
+  {
+    "document": "team14-09.pdf",
+    "language": "zh",
+    "scenario": "currency",
+    "expected": {
+      "application_id": "T14-SYN-009",
+      "applicant_name": "虛構測試員I",
+      "monthly_income": "54750",
+      "monthly_expenses": "26500",
+      "loan_amount": "271500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-009",
+      "applicant_name": "虛構測試員I",
+      "monthly_income": "新臺幣 54,750 元",
+      "monthly_expenses": "NT$ 26,500",
+      "loan_amount": "271,500",
+      "loan_term": "3 年"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "efe1d25cec23564af1be272d2613c95f0f83613bd4f7e6a14d2070ab8467a913"
+  },
+  {
+    "document": "team14-10.pdf",
+    "language": "en",
+    "scenario": "currency",
+    "expected": {
+      "application_id": "T14-SYN-010",
+      "applicant_name": "Fictional Applicant J",
+      "monthly_income": "55500",
+      "monthly_expenses": "27000",
+      "loan_amount": "275000",
+      "loan_term": 48
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-010",
+      "applicant_name": "Fictional Applicant J",
+      "monthly_income": "TWD 55,500.00",
+      "monthly_expenses": "27,000",
+      "loan_amount": "NT$ 275,000",
+      "loan_term": "4 years"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "055a012805d767ddf6cb8394d580f0237adc02514e5f8df156eab3cd360ab224"
+  },
+  {
+    "document": "team14-11.pdf",
+    "language": "zh",
+    "scenario": "missing_income",
+    "expected": {
+      "application_id": "T14-SYN-011",
+      "applicant_name": "虛構測試員K",
+      "monthly_income": null,
+      "monthly_expenses": "27500",
+      "loan_amount": "278500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "NEEDS_SUPPLEMENT",
+    "printed": {
+      "application_id": "T14-SYN-011",
+      "applicant_name": "虛構測試員K",
+      "monthly_expenses": "27,500",
+      "loan_amount": "278,500",
+      "loan_term": "36 個月"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "af9cffa763354d16d065e5edc2471eb473b1d668b0e3d504f8ea548778d37d53"
+  },
+  {
+    "document": "team14-12.pdf",
+    "language": "en",
+    "scenario": "missing_term",
+    "expected": {
+      "application_id": "T14-SYN-012",
+      "applicant_name": "Fictional Applicant L",
+      "monthly_income": "57000",
+      "monthly_expenses": "28000",
+      "loan_amount": "282000",
+      "loan_term": null
+    },
+    "expected_status_from_source": "NEEDS_SUPPLEMENT",
+    "printed": {
+      "application_id": "T14-SYN-012",
+      "applicant_name": "Fictional Applicant L",
+      "monthly_income": "57,000",
+      "monthly_expenses": "28,000",
+      "loan_amount": "282,000"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount"
+    ],
+    "sha256": "45292b9b5f882bced84aab7768af1f012e92ce1603dd430876e06e4b3fca4ba8"
+  },
+  {
+    "document": "team14-13.pdf",
+    "language": "zh",
+    "scenario": "missing_name",
+    "expected": {
+      "application_id": "T14-SYN-013",
+      "applicant_name": null,
+      "monthly_income": "57750",
+      "monthly_expenses": "28500",
+      "loan_amount": "285500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "NEEDS_SUPPLEMENT",
+    "printed": {
+      "application_id": "T14-SYN-013",
+      "monthly_income": "57,750",
+      "monthly_expenses": "28,500",
+      "loan_amount": "285,500",
+      "loan_term": "36 個月"
+    },
+    "present_fields": [
+      "application_id",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "b227e543be21b3db833142d6c2fed3b24ce67b955a7b4dad601864eec9d98c45"
+  },
+  {
+    "document": "team14-14.pdf",
+    "language": "en",
+    "scenario": "bad_amount",
+    "expected": {
+      "application_id": "T14-SYN-014",
+      "applicant_name": "Fictional Applicant N",
+      "monthly_income": "58500",
+      "monthly_expenses": "29000",
+      "loan_amount": null,
+      "loan_term": 48
+    },
+    "expected_status_from_source": "NEEDS_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-014",
+      "applicant_name": "Fictional Applicant N",
+      "monthly_income": "58,500",
+      "monthly_expenses": "29,000",
+      "loan_amount": "NT$ 3O0,000",
+      "loan_term": "48 months"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "bffbf5ebfac4c7b3939724417894799918ed39d3ab783c9ffee34f8c99cd94d7"
+  },
+  {
+    "document": "team14-15.pdf",
+    "language": "zh",
+    "scenario": "expense_over_income",
+    "expected": {
+      "application_id": "T14-SYN-015",
+      "applicant_name": "虛構測試員O",
+      "monthly_income": "59250",
+      "monthly_expenses": "76000",
+      "loan_amount": "292500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "NEEDS_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-015",
+      "applicant_name": "虛構測試員O",
+      "monthly_income": "59,250",
+      "monthly_expenses": "76,000",
+      "loan_amount": "292,500",
+      "loan_term": "36 個月"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "c024498d507519f137e9c2d079cbfa59f3f1acb00bb4bee47713b01a3bde7535"
+  },
+  {
+    "document": "team14-16.pdf",
+    "language": "en",
+    "scenario": "principal_over_budget",
+    "expected": {
+      "application_id": "T14-SYN-016",
+      "applicant_name": "Fictional Applicant P",
+      "monthly_income": "60000",
+      "monthly_expenses": "30000",
+      "loan_amount": "2000000",
+      "loan_term": 48
+    },
+    "expected_status_from_source": "NEEDS_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-016",
+      "applicant_name": "Fictional Applicant P",
+      "monthly_income": "60,000",
+      "monthly_expenses": "30,000",
+      "loan_amount": "2,000,000",
+      "loan_term": "48 months"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "a49044fee0187cba8771fda5334ed681120f4fbd0ccf0bccf1e81fa3b0932a0f"
+  },
+  {
+    "document": "team14-17.pdf",
+    "language": "zh",
+    "scenario": "low_resolution",
+    "expected": {
+      "application_id": "T14-SYN-017",
+      "applicant_name": "虛構測試員Q",
+      "monthly_income": "60750",
+      "monthly_expenses": "30500",
+      "loan_amount": "299500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-017",
+      "applicant_name": "虛構測試員Q",
+      "monthly_income": "60,750",
+      "monthly_expenses": "30,500",
+      "loan_amount": "299,500",
+      "loan_term": "36 個月"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "4bb7a47ad1b0a3b729f415cea5dedef677a00fd077b5ca90ade850298e36b7a6"
+  },
+  {
+    "document": "team14-18.pdf",
+    "language": "en",
+    "scenario": "low_resolution",
+    "expected": {
+      "application_id": "T14-SYN-018",
+      "applicant_name": "Fictional Applicant R",
+      "monthly_income": "61500",
+      "monthly_expenses": "31000",
+      "loan_amount": "303000",
+      "loan_term": 48
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-018",
+      "applicant_name": "Fictional Applicant R",
+      "monthly_income": "61,500",
+      "monthly_expenses": "31,000",
+      "loan_amount": "303,000",
+      "loan_term": "48 months"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "bb9729ae040c665dd6b578d74e36655eb19705ef8eabb3f24262af4fd4425bf3"
+  },
+  {
+    "document": "team14-19.pdf",
+    "language": "zh",
+    "scenario": "blurred",
+    "expected": {
+      "application_id": "T14-SYN-019",
+      "applicant_name": "虛構測試員S",
+      "monthly_income": "62250",
+      "monthly_expenses": "31500",
+      "loan_amount": "306500",
+      "loan_term": 36
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-019",
+      "applicant_name": "虛構測試員S",
+      "monthly_income": "62,250",
+      "monthly_expenses": "31,500",
+      "loan_amount": "306,500",
+      "loan_term": "36 個月"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "471d7702cb9e6d700d185941aebfbeee1898b737474b6a013c357f06d27bdb7f"
+  },
+  {
+    "document": "team14-20.pdf",
+    "language": "en",
+    "scenario": "blurred",
+    "expected": {
+      "application_id": "T14-SYN-020",
+      "applicant_name": "Fictional Applicant T",
+      "monthly_income": "63000",
+      "monthly_expenses": "32000",
+      "loan_amount": "310000",
+      "loan_term": 48
+    },
+    "expected_status_from_source": "PENDING_REVIEW",
+    "printed": {
+      "application_id": "T14-SYN-020",
+      "applicant_name": "Fictional Applicant T",
+      "monthly_income": "63,000",
+      "monthly_expenses": "32,000",
+      "loan_amount": "310,000",
+      "loan_term": "48 months"
+    },
+    "present_fields": [
+      "application_id",
+      "applicant_name",
+      "monthly_income",
+      "monthly_expenses",
+      "loan_amount",
+      "loan_term"
+    ],
+    "sha256": "68864a3dff4d7eefbd39b0060cac449f002910d36bd9b2434748e2d32457a95b"
+  }
+]

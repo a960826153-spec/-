@@ -1,0 +1,224 @@
+{
+  "api_success": true,
+  "mode": "detect",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-05.pdf",
+  "elapsed_ms": 665.76,
+  "request_id": "d72c45cf-30c4-4696-aa6b-0cfbe6be81a4",
+  "model_version": "1.0",
+  "line_count": 15,
+  "lines": [
+    {
+      "order": 1,
+      "text": "虛構申貸申請表",
+      "confidence": 62.53188705444336,
+      "page": 1,
+      "top": 0.08595212548971176,
+      "left": 0.10130909830331802
+    },
+    {
+      "order": 2,
+      "text": "第 14 組 I 僅供 OCR 評估",
+      "confidence": 98.03804779052734,
+      "page": 1,
+      "top": 0.14447063207626343,
+      "left": 0.10176345705986023
+    },
+    {
+      "order": 3,
+      "text": "申請編號:",
+      "confidence": 93.94132232666016,
+      "page": 1,
+      "top": 0.22755682468414307,
+      "left": 0.1037554144859314
+    },
+    {
+      "order": 4,
+      "text": "T14-SYN-005",
+      "confidence": 99.92028045654297,
+      "page": 1,
+      "top": 0.25783663988113403,
+      "left": 0.09976612031459808
+    },
+    {
+      "order": 5,
+      "text": "申請人姓名:",
+      "confidence": 87.20503997802734,
+      "page": 1,
+      "top": 0.30317413806915283,
+      "left": 0.1032429113984108
+    },
+    {
+      "order": 6,
+      "text": "虛構測試員E",
+      "confidence": 74.01148223876953,
+      "page": 1,
+      "top": 0.3330182433128357,
+      "left": 0.10193485021591187
+    },
+    {
+      "order": 7,
+      "text": "每月收入:",
+      "confidence": 85.49107360839844,
+      "page": 1,
+      "top": 0.3794756233692169,
+      "left": 0.10174310207366943
+    },
+    {
+      "order": 8,
+      "text": "51,750",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.40952324867248535,
+      "left": 0.10238207876682281
+    },
+    {
+      "order": 9,
+      "text": "每月支出:",
+      "confidence": 85.53092956542969,
+      "page": 1,
+      "top": 0.4553593397140503,
+      "left": 0.10165878385305405
+    },
+    {
+      "order": 10,
+      "text": "24,500",
+      "confidence": 99.92028045654297,
+      "page": 1,
+      "top": 0.4859674870967865,
+      "left": 0.10150207579135895
+    },
+    {
+      "order": 11,
+      "text": "申貸金額:",
+      "confidence": 82.10299682617188,
+      "page": 1,
+      "top": 0.5312841534614563,
+      "left": 0.1038360595703125
+    },
+    {
+      "order": 12,
+      "text": "257,500",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.5615283846855164,
+      "left": 0.10167201608419418
+    },
+    {
+      "order": 13,
+      "text": "貸款期限:",
+      "confidence": 88.28125,
+      "page": 1,
+      "top": 0.6073861718177795,
+      "left": 0.10217069834470749
+    },
+    {
+      "order": 14,
+      "text": "36 個月",
+      "confidence": 99.90035247802734,
+      "page": 1,
+      "top": 0.6367235779762268,
+      "left": 0.10199377685785294
+    },
+    {
+      "order": 15,
+      "text": "合成資料 I 無真實客戶資訊",
+      "confidence": 96.08438110351562,
+      "page": 1,
+      "top": 0.9052489995956421,
+      "left": 0.10153404623270035
+    }
+  ],
+  "parse_line_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "result": {
+    "status": "NEEDS_REVIEW",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-005",
+        "value": "T14-SYN-005",
+        "confidence": 93.94132232666016,
+        "sources": [
+          3,
+          4
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "虛構測試員E",
+        "value": "虛構測試員E",
+        "confidence": 74.01148223876953,
+        "sources": [
+          5,
+          6
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "51,750",
+        "value": "51750",
+        "confidence": 85.49107360839844,
+        "sources": [
+          7,
+          8
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "24,500",
+        "value": "24500",
+        "confidence": 85.53092956542969,
+        "sources": [
+          9,
+          10
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "257,500",
+        "value": "257500",
+        "confidence": 82.10299682617188,
+        "sources": [
+          11,
+          12
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": "36 個月",
+        "value": 36,
+        "confidence": 88.28125,
+        "sources": [
+          13,
+          14
+        ],
+        "alternatives": []
+      }
+    },
+    "issues": [
+      {
+        "code": "low_confidence",
+        "field": "applicant_name"
+      },
+      {
+        "code": "low_confidence",
+        "field": "loan_amount"
+      }
+    ]
+  }
+}

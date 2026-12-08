@@ -1,0 +1,76 @@
+{
+  "source_sha256": "7f3a0965c654fb357433a52fd043435833a0010df8de41b76a9f9e989ac70ad6",
+  "source_verification": "Rendered original S3 PDF and inspected all six visible fields.",
+  "api": "DetectDocumentText",
+  "model_version": "1.0",
+  "line_count": 22,
+  "status": "PENDING_REVIEW",
+  "fields": {
+    "application_id": {
+      "expected": "LOAN001",
+      "raw": "LOAN001",
+      "value": "LOAN001",
+      "confidence": 99.99674224853516,
+      "sources": [
+        5
+      ],
+      "alternatives": [],
+      "matches_source": true
+    },
+    "applicant_name": {
+      "expected": "Test User A",
+      "raw": "Test User A",
+      "value": "Test User A",
+      "confidence": 99.90254211425781,
+      "sources": [
+        9
+      ],
+      "alternatives": [],
+      "matches_source": true
+    },
+    "monthly_income": {
+      "expected": "50000",
+      "raw": "50000",
+      "value": "50000",
+      "confidence": 99.97342681884766,
+      "sources": [
+        14
+      ],
+      "alternatives": [],
+      "matches_source": true
+    },
+    "monthly_expenses": {
+      "expected": "20000",
+      "raw": "20000",
+      "value": "20000",
+      "confidence": 99.9867172241211,
+      "sources": [
+        15
+      ],
+      "alternatives": [],
+      "matches_source": true
+    },
+    "loan_amount": {
+      "expected": "300000",
+      "raw": "300000",
+      "value": "300000",
+      "confidence": 99.88069152832031,
+      "sources": [
+        16
+      ],
+      "alternatives": [],
+      "matches_source": true
+    },
+    "loan_term": {
+      "expected": 36,
+      "raw": "36",
+      "value": 36,
+      "confidence": 99.95063781738281,
+      "sources": [
+        17
+      ],
+      "alternatives": [],
+      "matches_source": true
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "api_success": true,
+  "mode": "detect",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-02.pdf",
+  "elapsed_ms": 783.1,
+  "request_id": "c87fc582-fc6a-45f5-93bf-3dd5c3d10f94",
+  "model_version": "1.0",
+  "line_count": 12,
+  "lines": [
+    {
+      "order": 1,
+      "text": "Synthetic Loan Application",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.0872885137796402,
+      "left": 0.10237305611371994
+    },
+    {
+      "order": 2,
+      "text": "Team 14",
+      "confidence": 99.84056091308594,
+      "page": 1,
+      "top": 0.14518919587135315,
+      "left": 0.10045422613620758
+    },
+    {
+      "order": 3,
+      "text": "I",
+      "confidence": 43.605709075927734,
+      "page": 1,
+      "top": 0.14461615681648254,
+      "left": 0.18770389258861542
+    },
+    {
+      "order": 4,
+      "text": "OCR fixture only",
+      "confidence": 99.95037078857422,
+      "page": 1,
+      "top": 0.14447875320911407,
+      "left": 0.19742760062217712
+    },
+    {
+      "order": 5,
+      "text": "Application ID: T14-SYN-002",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.2276938408613205,
+      "left": 0.10089230537414551
+    },
+    {
+      "order": 6,
+      "text": "Applicant Name: Fictional Applicant B",
+      "confidence": 97.1561279296875,
+      "page": 1,
+      "top": 0.2857130765914917,
+      "left": 0.10071232914924622
+    },
+    {
+      "order": 7,
+      "text": "Monthly Income: 49,500",
+      "confidence": 99.93356323242188,
+      "page": 1,
+      "top": 0.3442031145095825,
+      "left": 0.10277912765741348
+    },
+    {
+      "order": 8,
+      "text": "Monthly Expenses: 23,000",
+      "confidence": 99.94685363769531,
+      "page": 1,
+      "top": 0.40217188000679016,
+      "left": 0.10283173620700836
+    },
+    {
+      "order": 9,
+      "text": "Loan Amount: 247,000",
+      "confidence": 99.97342681884766,
+      "page": 1,
+      "top": 0.4610065519809723,
+      "left": 0.10268507897853851
+    },
+    {
+      "order": 10,
+      "text": "Loan Term: 48 months",
+      "confidence": 99.95769500732422,
+      "page": 1,
+      "top": 0.5187514424324036,
+      "left": 0.10286859422922134
+    },
+    {
+      "order": 11,
+      "text": "Fictional data",
+      "confidence": 99.87712860107422,
+      "page": 1,
+      "top": 0.9057469367980957,
+      "left": 0.10181891918182373
+    },
+    {
+      "order": 12,
+      "text": "No real customer information",
+      "confidence": 99.9428482055664,
+      "page": 1,
+      "top": 0.9056737422943115,
+      "left": 0.23179347813129425
+    }
+  ],
+  "parse_line_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "result": {
+    "status": "PENDING_REVIEW",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-002",
+        "value": "T14-SYN-002",
+        "confidence": 99.96014404296875,
+        "sources": [
+          5
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "Fictional Applicant B",
+        "value": "Fictional Applicant B",
+        "confidence": 97.1561279296875,
+        "sources": [
+          6
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "49,500",
+        "value": "49500",
+        "confidence": 99.93356323242188,
+        "sources": [
+          7
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "23,000",
+        "value": "23000",
+        "confidence": 99.94685363769531,
+        "sources": [
+          8
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "247,000",
+        "value": "247000",
+        "confidence": 99.97342681884766,
+        "sources": [
+          9
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": "48 months",
+        "value": 48,
+        "confidence": 99.95769500732422,
+        "sources": [
+          10
+        ],
+        "alternatives": []
+      }
+    },
+    "issues": []
+  }
+}

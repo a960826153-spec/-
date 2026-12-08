@@ -1,0 +1,187 @@
+{
+  "api_success": true,
+  "mode": "detect",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-16.pdf",
+  "elapsed_ms": 693.84,
+  "request_id": "db549d80-3201-43b3-9add-0f319322da02",
+  "model_version": "1.0",
+  "line_count": 12,
+  "lines": [
+    {
+      "order": 1,
+      "text": "Synthetic Loan Application",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.08727344870567322,
+      "left": 0.10244494676589966
+    },
+    {
+      "order": 2,
+      "text": "Team 14",
+      "confidence": 99.84056091308594,
+      "page": 1,
+      "top": 0.14520953595638275,
+      "left": 0.10049779713153839
+    },
+    {
+      "order": 3,
+      "text": "I",
+      "confidence": 43.709842681884766,
+      "page": 1,
+      "top": 0.14452549815177917,
+      "left": 0.18771855533123016
+    },
+    {
+      "order": 4,
+      "text": "OCR fixture only",
+      "confidence": 99.97017669677734,
+      "page": 1,
+      "top": 0.14456506073474884,
+      "left": 0.19744190573692322
+    },
+    {
+      "order": 5,
+      "text": "Application ID: T14-SYN-016",
+      "confidence": 99.94685363769531,
+      "page": 1,
+      "top": 0.22776354849338531,
+      "left": 0.10095364600419998
+    },
+    {
+      "order": 6,
+      "text": "Applicant Name: Fictional Applicant P",
+      "confidence": 99.91442108154297,
+      "page": 1,
+      "top": 0.2857704162597656,
+      "left": 0.10078396648168564
+    },
+    {
+      "order": 7,
+      "text": "Monthly Income: 60,000",
+      "confidence": 99.88042449951172,
+      "page": 1,
+      "top": 0.34421035647392273,
+      "left": 0.10297507047653198
+    },
+    {
+      "order": 8,
+      "text": "Monthly Expenses: 30,000",
+      "confidence": 99.84056091308594,
+      "page": 1,
+      "top": 0.4023514688014984,
+      "left": 0.10291646420955658
+    },
+    {
+      "order": 9,
+      "text": "Loan Amount: 2,000,000",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.46095842123031616,
+      "left": 0.10280408710241318
+    },
+    {
+      "order": 10,
+      "text": "Loan Term: 48 months",
+      "confidence": 99.96766662597656,
+      "page": 1,
+      "top": 0.5186352729797363,
+      "left": 0.10288731753826141
+    },
+    {
+      "order": 11,
+      "text": "Fictional data",
+      "confidence": 99.92595672607422,
+      "page": 1,
+      "top": 0.9057381749153137,
+      "left": 0.10198553651571274
+    },
+    {
+      "order": 12,
+      "text": "No real customer information",
+      "confidence": 99.93797302246094,
+      "page": 1,
+      "top": 0.9057630896568298,
+      "left": 0.2319028228521347
+    }
+  ],
+  "parse_line_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "result": {
+    "status": "NEEDS_REVIEW",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-016",
+        "value": "T14-SYN-016",
+        "confidence": 99.94685363769531,
+        "sources": [
+          5
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "Fictional Applicant P",
+        "value": "Fictional Applicant P",
+        "confidence": 99.91442108154297,
+        "sources": [
+          6
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "60,000",
+        "value": "60000",
+        "confidence": 99.88042449951172,
+        "sources": [
+          7
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "30,000",
+        "value": "30000",
+        "confidence": 99.84056091308594,
+        "sources": [
+          8
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "2,000,000",
+        "value": "2000000",
+        "confidence": 99.96014404296875,
+        "sources": [
+          9
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": "48 months",
+        "value": 48,
+        "confidence": 99.96766662597656,
+        "sources": [
+          10
+        ],
+        "alternatives": []
+      }
+    },
+    "issues": [
+      {
+        "code": "principal_exceeds_disposable_income",
+        "field": "loan_amount"
+      }
+    ]
+  }
+}

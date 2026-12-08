@@ -1,0 +1,252 @@
+{
+  "api_success": true,
+  "mode": "detect",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-08.pdf",
+  "elapsed_ms": 720.59,
+  "request_id": "57b77959-aef7-4397-9f2c-ee53acbbbb6c",
+  "model_version": "1.0",
+  "line_count": 19,
+  "lines": [
+    {
+      "order": 1,
+      "text": "Synthetic Loan Application",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.08725420385599136,
+      "left": 0.10235283523797989
+    },
+    {
+      "order": 2,
+      "text": "Team 14",
+      "confidence": 99.84056091308594,
+      "page": 1,
+      "top": 0.14522147178649902,
+      "left": 0.10046039521694183
+    },
+    {
+      "order": 3,
+      "text": "I",
+      "confidence": 43.551998138427734,
+      "page": 1,
+      "top": 0.14455941319465637,
+      "left": 0.18763467669487
+    },
+    {
+      "order": 4,
+      "text": "OCR fixture only",
+      "confidence": 99.94685363769531,
+      "page": 1,
+      "top": 0.1444368213415146,
+      "left": 0.19747205078601837
+    },
+    {
+      "order": 5,
+      "text": "Application ID:",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.22780443727970123,
+      "left": 0.10088295489549637
+    },
+    {
+      "order": 6,
+      "text": "T14-SYN-008",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.2278808206319809,
+      "left": 0.4786239266395569
+    },
+    {
+      "order": 7,
+      "text": "Applicant Name:",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.2860282063484192,
+      "left": 0.10064024478197098
+    },
+    {
+      "order": 8,
+      "text": "Fictional Applicant H",
+      "confidence": 98.86087799072266,
+      "page": 1,
+      "top": 0.28578147292137146,
+      "left": 0.480737566947937
+    },
+    {
+      "order": 9,
+      "text": "Monthly Income:",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.3442330062389374,
+      "left": 0.10284798592329025
+    },
+    {
+      "order": 10,
+      "text": "54,000",
+      "confidence": 99.92028045654297,
+      "page": 1,
+      "top": 0.344516396522522,
+      "left": 0.4802479147911072
+    },
+    {
+      "order": 11,
+      "text": "Monthly Expenses:",
+      "confidence": 99.98007202148438,
+      "page": 1,
+      "top": 0.4022463858127594,
+      "left": 0.10280206054449081
+    },
+    {
+      "order": 12,
+      "text": "26,000",
+      "confidence": 99.92028045654297,
+      "page": 1,
+      "top": 0.40221768617630005,
+      "left": 0.4797847867012024
+    },
+    {
+      "order": 13,
+      "text": "Loan Amount:",
+      "confidence": 99.98007202148438,
+      "page": 1,
+      "top": 0.4611758589744568,
+      "left": 0.1025179848074913
+    },
+    {
+      "order": 14,
+      "text": "268,000",
+      "confidence": 99.88042449951172,
+      "page": 1,
+      "top": 0.4606741666793823,
+      "left": 0.4793068766593933
+    },
+    {
+      "order": 15,
+      "text": "Loan Term:",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.5192860960960388,
+      "left": 0.10268298536539078
+    },
+    {
+      "order": 16,
+      "text": "48 months",
+      "confidence": 99.95525360107422,
+      "page": 1,
+      "top": 0.5189493894577026,
+      "left": 0.4786526560783386
+    },
+    {
+      "order": 17,
+      "text": "Fictional data",
+      "confidence": 99.88610076904297,
+      "page": 1,
+      "top": 0.9057056307792664,
+      "left": 0.10179403424263
+    },
+    {
+      "order": 18,
+      "text": "I",
+      "confidence": 42.88036346435547,
+      "page": 1,
+      "top": 0.9056148529052734,
+      "left": 0.22271782159805298
+    },
+    {
+      "order": 19,
+      "text": "No real customer information",
+      "confidence": 99.95525360107422,
+      "page": 1,
+      "top": 0.9053564667701721,
+      "left": 0.2318674921989441
+    }
+  ],
+  "parse_line_order": [
+    1,
+    3,
+    4,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "result": {
+    "status": "NEEDS_SUPPLEMENT",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-008",
+        "value": "T14-SYN-008",
+        "confidence": 99.96014404296875,
+        "sources": [
+          5,
+          6
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": null,
+        "value": null,
+        "confidence": null,
+        "sources": []
+      },
+      "monthly_income": {
+        "raw": "54,000",
+        "value": "54000",
+        "confidence": 99.92028045654297,
+        "sources": [
+          9,
+          10
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": null,
+        "value": null,
+        "confidence": null,
+        "sources": []
+      },
+      "loan_amount": {
+        "raw": null,
+        "value": null,
+        "confidence": null,
+        "sources": []
+      },
+      "loan_term": {
+        "raw": null,
+        "value": null,
+        "confidence": null,
+        "sources": []
+      }
+    },
+    "issues": [
+      {
+        "code": "missing_field",
+        "field": "applicant_name"
+      },
+      {
+        "code": "missing_field",
+        "field": "monthly_expenses"
+      },
+      {
+        "code": "missing_field",
+        "field": "loan_amount"
+      },
+      {
+        "code": "missing_field",
+        "field": "loan_term"
+      }
+    ]
+  }
+}

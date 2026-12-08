@@ -1,5 +1,11 @@
 # 金融上雲實務｜第 14 組數位申貸專題
 
+## Sprint 3｜AWS 繁中 OCR 修正
+
+2026 年 12 月 8 日在 AWS Academy `us-east-1` 使用 `DetectDocumentText`，原始英文單頁及繁中試件逐欄核對均為 6／6。20 份合成文件全數取得 API 回應，首輪欄位正確率為 91.45%（107／117）。修正雙欄座標配對與金額格式後，同一批回應離線重算為 97.44%（114／117）。
+
+Sprint 3 程式為 `ocr_v2.py`，`app.py` 提供原始 `FORMS` MVP 重現。AWS 指令、低信心覆核、補件分流、評估分工與結果詳見 [Sprint 3 技術修正](SPRINT3_OCR_IMPROVEMENT.md)。 [AWS 架構圖](architecture/sprint3-aws.png)
+
 ## 1. 專題介紹
 
 ### 專題名稱
@@ -371,6 +377,8 @@ DynamoDB verification: PASS
 ---
 
 ## 7. 模擬資料與 EDA 分析
+
+本節保存期中 EDA 紀錄。Sprint 3 評估改用 [20 份合成文件](ocr-evaluation/documents/)、[標準答案](ocr-evaluation/ground_truth.json) 與 [AWS 逐欄結果](ocr-evaluation/results/detect-baseline/field-comparison.csv)。
 
 ### 資料來源
 

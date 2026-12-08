@@ -1,0 +1,155 @@
+{
+  "api_success": true,
+  "mode": "detect",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-20.pdf",
+  "elapsed_ms": 754.41,
+  "request_id": "e1ccc418-11de-4ed1-804e-01c79f9a67ba",
+  "model_version": "1.0",
+  "line_count": 9,
+  "lines": [
+    {
+      "order": 1,
+      "text": "Synthetic Loan Application",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.08661877363920212,
+      "left": 0.10211020708084106
+    },
+    {
+      "order": 2,
+      "text": "Team 14 I OCR fixture only",
+      "confidence": 95.1905288696289,
+      "page": 1,
+      "top": 0.14307476580142975,
+      "left": 0.09996157884597778
+    },
+    {
+      "order": 3,
+      "text": "Application ID: T14-SYN-020",
+      "confidence": 99.9867172241211,
+      "page": 1,
+      "top": 0.2278914451599121,
+      "left": 0.1007191389799118
+    },
+    {
+      "order": 4,
+      "text": "Applicant Name: Fictional Applicant T",
+      "confidence": 99.95264434814453,
+      "page": 1,
+      "top": 0.2855645418167114,
+      "left": 0.10042483359575272
+    },
+    {
+      "order": 5,
+      "text": "Monthly Income: 63,000",
+      "confidence": 99.84056091308594,
+      "page": 1,
+      "top": 0.3442051112651825,
+      "left": 0.10201507061719894
+    },
+    {
+      "order": 6,
+      "text": "Monthly Expenses: 32,000",
+      "confidence": 99.90699005126953,
+      "page": 1,
+      "top": 0.4021661877632141,
+      "left": 0.10199295729398727
+    },
+    {
+      "order": 7,
+      "text": "Loan Amount: 310,000",
+      "confidence": 99.78741455078125,
+      "page": 1,
+      "top": 0.4610477685928345,
+      "left": 0.1018768921494484
+    },
+    {
+      "order": 8,
+      "text": "Loan Term: 48 months",
+      "confidence": 99.95281982421875,
+      "page": 1,
+      "top": 0.5183513760566711,
+      "left": 0.10208458453416824
+    },
+    {
+      "order": 9,
+      "text": "Fictional data I No real customer information",
+      "confidence": 97.09793090820312,
+      "page": 1,
+      "top": 0.9047617316246033,
+      "left": 0.10098474472761154
+    }
+  ],
+  "parse_line_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "result": {
+    "status": "PENDING_REVIEW",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-020",
+        "value": "T14-SYN-020",
+        "confidence": 99.9867172241211,
+        "sources": [
+          3
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "Fictional Applicant T",
+        "value": "Fictional Applicant T",
+        "confidence": 99.95264434814453,
+        "sources": [
+          4
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "63,000",
+        "value": "63000",
+        "confidence": 99.84056091308594,
+        "sources": [
+          5
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "32,000",
+        "value": "32000",
+        "confidence": 99.90699005126953,
+        "sources": [
+          6
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "310,000",
+        "value": "310000",
+        "confidence": 99.78741455078125,
+        "sources": [
+          7
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": "48 months",
+        "value": 48,
+        "confidence": 99.95281982421875,
+        "sources": [
+          8
+        ],
+        "alternatives": []
+      }
+    },
+    "issues": []
+  }
+}
