@@ -1,5 +1,16 @@
 # 金融上雲實務｜第 14 組數位申貸專題
 
+## 期末交付｜Sprint 4
+
+AWS Academy 北維吉尼亞（`us-east-1`）使用合成文件驗證 S3 事件觸發 Lambda、Textract 辨識與分流。人工登記補件後，已從 S3 讀回稽核結果並核對 ETag。
+
+- [重現步驟](automation/README.md) · [部署與驗收紀錄](AWS_DEPLOYMENT_REPORT.md) · [2 分鐘實機 Demo](https://www.youtube.com/watch?v=XQO2XW8e4jk)
+- 20 份合成 PDF 由 DetectDocumentText 與 LAYOUT 各處理 20／20 件，兩者皆辨識正確 114／117 個有值欄位（97.44%）。[Detect 逐欄結果](ocr-evaluation/results/parser-replay/field-comparison.csv) · [LAYOUT 逐欄結果](ocr-evaluation/results/layout-live/field-comparison.csv)
+- 期末估價為 US$1.56／月、US$18.72／年。 [用量與估價](cost/AUTOMATION_COST.md)
+- AWS 跨文件收入比對、補件後重新觸發、同檔重送的 AWS 驗收及 G3 交接仍待確認。
+
+下文保留期中 MVP 的實作與驗收紀錄。期中操作另見 [MVP 重現步驟](MVP_REPRODUCE.md)。
+
 ## Sprint 3｜AWS 繁中 OCR 修正
 
 2026 年 12 月 8 日在 AWS Academy `us-east-1` 使用 `DetectDocumentText`，原始英文單頁及繁中試件逐欄核對均為 6／6。20 份合成文件全數取得 API 回應，首輪欄位正確率為 91.45%（107／117）。修正雙欄座標配對與金額格式後，同一批回應離線重算為 97.44%（114／117）。

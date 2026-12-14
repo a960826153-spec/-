@@ -1,5 +1,20 @@
 # 第 14 組｜OCR 自動化成本試算
 
+## 期末簡報採用的估價
+
+北維吉尼亞 `us-east-1`，2026 年 12 月 12 日估價。每月 1,000 份單頁 PDF，預付 US$0、月費 US$1.56、12 個月 US$18.72。
+
+| 服務 | 每月用量假設 | 月費（美元） |
+| --- | --- | ---: |
+| Textract DetectDocumentText | 1,000 頁 | 1.50 |
+| S3 Standard | 0.6 GB、PUT 與 GET 各 3,000 次 | 0.03 |
+| Lambda x86 | 1,000 次、256 MB、平均計費 4.097 秒 | 0.02 |
+| CloudWatch Logs | 匯入 0.02 GB、存檔約 0.003 GB | 0.01 |
+
+未扣免費額度。DynamoDB、補件重跑與跨區傳輸另計。 [AWS Pricing Calculator 分享估價](https://calculator.aws/#/estimate?id=57ffd5598e770e6a7a0b340c8da6a635ab3f1f62)
+
+## 先前用量情境
+
 區域為美東維吉尼亞北部 `us-east-1`。沿用期中每月 1,000 份單頁 PDF 的工作量。以下為按量牌價估算，實際帳單會受免費額度、資料傳輸及使用量影響。
 
 | 項目 | 假設 | 月費（美元） |
