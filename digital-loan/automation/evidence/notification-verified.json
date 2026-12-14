@@ -1,0 +1,25 @@
+{
+    "LambdaFunctionConfigurations": [
+        {
+            "Id": "team14-ocr-automation-pdf",
+            "LambdaFunctionArn": "arn:aws:lambda:us-east-1:<account-id>:function:team14-ocr-automation",
+            "Events": [
+                "s3:ObjectCreated:*"
+            ],
+            "Filter": {
+                "Key": {
+                    "FilterRules": [
+                        {
+                            "Name": "Prefix",
+                            "Value": "raw/team14-automation/"
+                        },
+                        {
+                            "Name": "Suffix",
+                            "Value": ".pdf"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

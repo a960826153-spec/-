@@ -1,0 +1,170 @@
+{
+  "document_count": 20,
+  "attempted": 20,
+  "api_success": 20,
+  "api_failed": 0,
+  "not_attempted": 0,
+  "api_success_rate": 1.0,
+  "field_accuracy": 0.9145299145299145,
+  "field_correct": 107,
+  "field_expected": 117,
+  "ocr_missing_required_rate": 0.05128205128205128,
+  "source_missing_required_rate": 0.025,
+  "per_field": {
+    "application_id": {
+      "correct": 20,
+      "source_present": 20,
+      "accuracy": 1.0,
+      "ocr_missing_rate": 0.0
+    },
+    "applicant_name": {
+      "correct": 15,
+      "missing": 2,
+      "value_mismatch": 2,
+      "correctly_absent": 1,
+      "source_present": 19,
+      "accuracy": 0.7894736842105263,
+      "ocr_missing_rate": 0.10526315789473684
+    },
+    "monthly_income": {
+      "correct": 19,
+      "correctly_absent": 1,
+      "source_present": 19,
+      "accuracy": 1.0,
+      "ocr_missing_rate": 0.0
+    },
+    "monthly_expenses": {
+      "correct": 18,
+      "missing": 1,
+      "unparseable_or_mismatch": 1,
+      "source_present": 20,
+      "accuracy": 0.9,
+      "ocr_missing_rate": 0.05
+    },
+    "loan_amount": {
+      "correct": 18,
+      "missing": 1,
+      "unparseable_or_mismatch": 1,
+      "source_present": 20,
+      "accuracy": 0.9,
+      "ocr_missing_rate": 0.05
+    },
+    "loan_term": {
+      "correct": 17,
+      "missing": 2,
+      "correctly_absent": 1,
+      "source_present": 19,
+      "accuracy": 0.8947368421052632,
+      "ocr_missing_rate": 0.10526315789473684
+    }
+  },
+  "failure_events": {
+    "Low confidence": 10,
+    "missing": 6,
+    "value_mismatch": 2,
+    "unparseable_or_mismatch": 2
+  },
+  "validation_issue_events": {
+    "low_confidence": 10,
+    "missing_field": 9,
+    "invalid_money": 1,
+    "expenses_at_least_income": 1,
+    "principal_exceeds_disposable_income": 1
+  },
+  "statuses": {
+    "PENDING_REVIEW": 7,
+    "NEEDS_REVIEW": 8,
+    "NEEDS_SUPPLEMENT": 5
+  },
+  "status_differs_from_source_baseline": 9,
+  "api_latency_ms": {
+    "count": 20,
+    "mean": 853.01,
+    "median": 782.87
+  },
+  "scenarios": {
+    "standard": {
+      "attempted": 2,
+      "api_success": 2
+    },
+    "shuffled": {
+      "attempted": 2,
+      "api_success": 2
+    },
+    "label_above": {
+      "attempted": 2,
+      "api_success": 2
+    },
+    "aligned": {
+      "attempted": 2,
+      "api_success": 2
+    },
+    "currency": {
+      "attempted": 2,
+      "api_success": 2
+    },
+    "missing_income": {
+      "attempted": 1,
+      "api_success": 1
+    },
+    "missing_term": {
+      "attempted": 1,
+      "api_success": 1
+    },
+    "missing_name": {
+      "attempted": 1,
+      "api_success": 1
+    },
+    "bad_amount": {
+      "attempted": 1,
+      "api_success": 1
+    },
+    "expense_over_income": {
+      "attempted": 1,
+      "api_success": 1
+    },
+    "principal_over_budget": {
+      "attempted": 1,
+      "api_success": 1
+    },
+    "low_resolution": {
+      "attempted": 2,
+      "api_success": 2
+    },
+    "blurred": {
+      "attempted": 2,
+      "api_success": 2
+    }
+  },
+  "measurement": "AWS_TEXTRACT",
+  "run": {
+    "started_utc": "2026-12-08T07:05:33.380504+00:00",
+    "region": "us-east-1",
+    "bucket": "fincloud-loan-team14-2026",
+    "prefix": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8",
+    "mode": "detect",
+    "confidence_threshold": 85.0,
+    "sources": {
+      "team14-01.pdf": "134dcce1901b2340fde051ee9bb90a3289145e292b320b5ac1174cd885b3fd91",
+      "team14-02.pdf": "d3bf3195c949942aac40391a1e7f7626fe0e03ae19bd2c670472b12bda2322f9",
+      "team14-03.pdf": "7ac8b6babc693396c805a299fbd55f195621f11b1e9ef47d628f2c9fae40fce6",
+      "team14-04.pdf": "976633688bf42b5122f9b7a97005d36162ddd77cf4760fe0b6e8f609f4d5d432",
+      "team14-05.pdf": "86475f10ba32445bcbc906a97be08e896b0c30501589e3a031fed1ddc794b709",
+      "team14-06.pdf": "4d18ad734eab22bbe0e45207c51ef55b881e180186acdffaea1d180a70517b1a",
+      "team14-07.pdf": "e60f6dfceced2a01056b73a8e873fafca3887f6dba51ffcde3ec26b1e81fc024",
+      "team14-08.pdf": "a3fa08fcf493102535bca74ba4f6e9f5c77a68cc59fcbf622c28777e25b7b06a",
+      "team14-09.pdf": "efe1d25cec23564af1be272d2613c95f0f83613bd4f7e6a14d2070ab8467a913",
+      "team14-10.pdf": "055a012805d767ddf6cb8394d580f0237adc02514e5f8df156eab3cd360ab224",
+      "team14-11.pdf": "af9cffa763354d16d065e5edc2471eb473b1d668b0e3d504f8ea548778d37d53",
+      "team14-12.pdf": "45292b9b5f882bced84aab7768af1f012e92ce1603dd430876e06e4b3fca4ba8",
+      "team14-13.pdf": "b227e543be21b3db833142d6c2fed3b24ce67b955a7b4dad601864eec9d98c45",
+      "team14-14.pdf": "bffbf5ebfac4c7b3939724417894799918ed39d3ab783c9ffee34f8c99cd94d7",
+      "team14-15.pdf": "c024498d507519f137e9c2d079cbfa59f3f1acb00bb4bee47713b01a3bde7535",
+      "team14-16.pdf": "a49044fee0187cba8771fda5334ed681120f4fbd0ccf0bccf1e81fa3b0932a0f",
+      "team14-17.pdf": "4bb7a47ad1b0a3b729f415cea5dedef677a00fd077b5ca90ade850298e36b7a6",
+      "team14-18.pdf": "bb9729ae040c665dd6b578d74e36655eb19705ef8eabb3f24262af4fd4425bf3",
+      "team14-19.pdf": "471d7702cb9e6d700d185941aebfbeee1898b737474b6a013c357f06d27bdb7f",
+      "team14-20.pdf": "68864a3dff4d7eefbd39b0060cac449f002910d36bd9b2434748e2d32457a95b"
+    }
+  }
+}

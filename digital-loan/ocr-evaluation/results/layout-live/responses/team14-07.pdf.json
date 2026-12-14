@@ -1,0 +1,273 @@
+{
+  "api_success": true,
+  "mode": "layout",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-07.pdf",
+  "elapsed_ms": 1167.37,
+  "request_id": "24886742-50ba-4eef-a7e2-46328282be5e",
+  "model_version": "1.0",
+  "line_count": 15,
+  "lines": [
+    {
+      "order": 1,
+      "text": "虛構申貸申請表",
+      "confidence": 64.96332550048828,
+      "page": 1,
+      "top": 0.08596453070640564,
+      "left": 0.10122706741094589
+    },
+    {
+      "order": 2,
+      "text": "第 14 組 I 僅供 OCR 評估",
+      "confidence": 95.22740173339844,
+      "page": 1,
+      "top": 0.14445990324020386,
+      "left": 0.10165080428123474
+    },
+    {
+      "order": 3,
+      "text": "申請編號:",
+      "confidence": 93.70216369628906,
+      "page": 1,
+      "top": 0.22744788229465485,
+      "left": 0.10354387015104294
+    },
+    {
+      "order": 4,
+      "text": "T14-SYN-007",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.22784675657749176,
+      "left": 0.47872045636177063
+    },
+    {
+      "order": 5,
+      "text": "申請人姓名:",
+      "confidence": 85.61064910888672,
+      "page": 1,
+      "top": 0.2853263020515442,
+      "left": 0.10314281284809113
+    },
+    {
+      "order": 6,
+      "text": "虛構測試員G",
+      "confidence": 68.720703125,
+      "page": 1,
+      "top": 0.2851083278656006,
+      "left": 0.4804200232028961
+    },
+    {
+      "order": 7,
+      "text": "每月收入:",
+      "confidence": 86.72672271728516,
+      "page": 1,
+      "top": 0.34362170100212097,
+      "left": 0.10171981155872345
+    },
+    {
+      "order": 8,
+      "text": "53,250",
+      "confidence": 99.88042449951172,
+      "page": 1,
+      "top": 0.3442592918872833,
+      "left": 0.48052099347114563
+    },
+    {
+      "order": 9,
+      "text": "每月支出:",
+      "confidence": 86.12882232666016,
+      "page": 1,
+      "top": 0.40180543065071106,
+      "left": 0.10149843990802765
+    },
+    {
+      "order": 10,
+      "text": "25,500",
+      "confidence": 99.88042449951172,
+      "page": 1,
+      "top": 0.4024212956428528,
+      "left": 0.47951796650886536
+    },
+    {
+      "order": 11,
+      "text": "申貸金額:",
+      "confidence": 78.15689086914062,
+      "page": 1,
+      "top": 0.4595600962638855,
+      "left": 0.10398497432470322
+    },
+    {
+      "order": 12,
+      "text": "264,500",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.46052828431129456,
+      "left": 0.4793919324874878
+    },
+    {
+      "order": 13,
+      "text": "貸款期限:",
+      "confidence": 87.28475952148438,
+      "page": 1,
+      "top": 0.518256664276123,
+      "left": 0.10190977156162262
+    },
+    {
+      "order": 14,
+      "text": "36 個月",
+      "confidence": 99.90035247802734,
+      "page": 1,
+      "top": 0.5181418061256409,
+      "left": 0.47991594672203064
+    },
+    {
+      "order": 15,
+      "text": "合成資料 I 無真實客戶資訊",
+      "confidence": 95.6330337524414,
+      "page": 1,
+      "top": 0.9051860570907593,
+      "left": 0.10171958059072495
+    }
+  ],
+  "parse_line_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "result": {
+    "status": "NEEDS_REVIEW",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-007",
+        "value": "T14-SYN-007",
+        "confidence": 93.70216369628906,
+        "sources": [
+          3,
+          4
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "虛構測試員G",
+        "value": "虛構測試員G",
+        "confidence": 68.720703125,
+        "sources": [
+          5,
+          6
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "53,250",
+        "value": "53250",
+        "confidence": 86.72672271728516,
+        "sources": [
+          7,
+          8
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "25,500",
+        "value": "25500",
+        "confidence": 86.12882232666016,
+        "sources": [
+          9,
+          10
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "264,500",
+        "value": "264500",
+        "confidence": 78.15689086914062,
+        "sources": [
+          11,
+          12
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": "36 個月",
+        "value": 36,
+        "confidence": 87.28475952148438,
+        "sources": [
+          13,
+          14
+        ],
+        "alternatives": []
+      }
+    },
+    "issues": [
+      {
+        "code": "low_confidence",
+        "field": "applicant_name"
+      },
+      {
+        "code": "low_confidence",
+        "field": "loan_amount"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "id": "88bb57b3115c4a7690244c6b55e8f24c",
+      "type": "LAYOUT_TITLE",
+      "confidence": 95.48003387451172,
+      "page": 1,
+      "related_ids": [
+        "3f401e20-111f-49da-9616-5ac72e77c547"
+      ]
+    },
+    {
+      "id": "7df42ab82d3c449a9c000a817c548157",
+      "type": "LAYOUT_TEXT",
+      "confidence": 100.0,
+      "page": 1,
+      "related_ids": [
+        "54865e7f-9135-4826-a4f1-b56aac63a1b0"
+      ]
+    },
+    {
+      "id": "23a565ec502b4b33987eabe68680beb4",
+      "type": "LAYOUT_KEY_VALUE",
+      "confidence": 97.02742767333984,
+      "page": 1,
+      "related_ids": [
+        "a36b5b98-7751-4fcc-b622-3cf11f22a33d",
+        "2bfd521e-f808-4616-817f-1cd4b950260c",
+        "63d91805-9e55-4599-991f-c708f9f23368",
+        "cb86f044-5edb-4399-aca2-27a4d3b37a9f",
+        "5a6cb532-3a9f-4c0c-834d-5df60c5bdd6c",
+        "82b78fd0-6f15-4b00-9530-68357684bfc3",
+        "7dc2bb66-20a8-4568-8987-f3aa70912b5e",
+        "efd5abac-0f27-4427-8228-7bff47490ed0",
+        "cb8b056b-7ab7-4952-85a6-f3e0c17febd1",
+        "c333bb4e-d285-4ba3-a5e3-cf9ef426873a",
+        "13aafaaf-5b9d-442d-b647-05fe48d2f6fb",
+        "18e7ae26-f43b-4913-89e3-a3238423941c"
+      ]
+    },
+    {
+      "id": "f8aaebc292dc4bdea27a8503c523bd28",
+      "type": "LAYOUT_FOOTER",
+      "confidence": 95.1171875,
+      "page": 1,
+      "related_ids": [
+        "e90b07c5-714e-4037-a9cf-c9aff06cabb6"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,10 @@
 # claims-eda
 模擬保險理賠資料EDA分析
 
+## 第 14 組數位申貸
+
+[期末自動化流程與驗收](digital-loan/README.md) · [期中 MVP 重現](digital-loan/MVP_REPRODUCE.md)
+
 ## 組員分工
 
 - 姓名：陳宥任

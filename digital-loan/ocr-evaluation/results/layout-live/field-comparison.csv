@@ -1,0 +1,121 @@
+﻿document,language,scenario,field,source_present,source_printed,expected,ocr_raw,ocr_normalized,confidence,score,status,expected_source_status
+team14-01.pdf,zh,standard,application_id,True,T14-SYN-001,T14-SYN-001,T14-SYN-001,T14-SYN-001,96.1535415649414,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-01.pdf,zh,standard,applicant_name,True,虛構測試員A,虛構測試員A,虛構測試員A,虛構測試員A,81.04671478271484,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-01.pdf,zh,standard,monthly_income,True,"48,750",48750,"48,750",48750,91.96827697753906,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-01.pdf,zh,standard,monthly_expenses,True,"22,500",22500,"22,500",22500,92.9249038696289,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-01.pdf,zh,standard,loan_amount,True,"243,500",243500,"243,500",243500,89.05850982666016,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-01.pdf,zh,standard,loan_term,True,36 個月,36,36 個月,36,96.00074005126953,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-02.pdf,en,standard,application_id,True,T14-SYN-002,T14-SYN-002,T14-SYN-002,T14-SYN-002,99.96014404296875,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-02.pdf,en,standard,applicant_name,True,Fictional Applicant B,Fictional Applicant B,Fictional Applicant B,Fictional Applicant B,97.1561279296875,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-02.pdf,en,standard,monthly_income,True,"49,500",49500,"49,500",49500,99.93356323242188,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-02.pdf,en,standard,monthly_expenses,True,"23,000",23000,"23,000",23000,99.94685363769531,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-02.pdf,en,standard,loan_amount,True,"247,000",247000,"247,000",247000,99.97342681884766,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-02.pdf,en,standard,loan_term,True,48 months,48,48 months,48,99.95769500732422,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-03.pdf,zh,shuffled,application_id,True,T14-SYN-003,T14-SYN-003,T14-SYN-003,T14-SYN-003,94.65880584716797,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-03.pdf,zh,shuffled,applicant_name,True,虛構測試員C,虛構測試員C,虛構測試員C,虛構測試員C,75.38663482666016,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-03.pdf,zh,shuffled,monthly_income,True,"50,250",50250,"50,250",50250,91.33051300048828,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-03.pdf,zh,shuffled,monthly_expenses,True,"23,500",23500,"23,500",23500,92.60602569580078,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-03.pdf,zh,shuffled,loan_amount,True,"250,500",250500,"250,500",250500,89.1980209350586,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-03.pdf,zh,shuffled,loan_term,True,36 個月,36,36 個月,36,95.21683502197266,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-04.pdf,en,shuffled,application_id,True,T14-SYN-004,T14-SYN-004,T14-SYN-004,T14-SYN-004,99.97342681884766,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-04.pdf,en,shuffled,applicant_name,True,Fictional Applicant D,Fictional Applicant D,Fictional Applicant D,Fictional Applicant D,99.998046875,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-04.pdf,en,shuffled,monthly_income,True,"51,000",51000,"51,000",51000,99.9867172241211,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-04.pdf,en,shuffled,monthly_expenses,True,"24,000",24000,"24,000",24000,99.97342681884766,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-04.pdf,en,shuffled,loan_amount,True,"254,000",254000,"254,000",254000,99.97342681884766,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-04.pdf,en,shuffled,loan_term,True,48 months,48,48 months,48,99.96766662597656,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-05.pdf,zh,label_above,application_id,True,T14-SYN-005,T14-SYN-005,T14-SYN-005,T14-SYN-005,93.94132232666016,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-05.pdf,zh,label_above,applicant_name,True,虛構測試員E,虛構測試員E,虛構測試員E,虛構測試員E,74.01148223876953,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-05.pdf,zh,label_above,monthly_income,True,"51,750",51750,"51,750",51750,85.49107360839844,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-05.pdf,zh,label_above,monthly_expenses,True,"24,500",24500,"24,500",24500,85.53092956542969,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-05.pdf,zh,label_above,loan_amount,True,"257,500",257500,"257,500",257500,82.10299682617188,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-05.pdf,zh,label_above,loan_term,True,36 個月,36,36 個月,36,88.28125,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-06.pdf,en,label_above,application_id,True,T14-SYN-006,T14-SYN-006,T14-SYN-006,T14-SYN-006,99.88042449951172,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-06.pdf,en,label_above,applicant_name,True,Fictional Applicant F,Fictional Applicant F,Fictional Applicant F,Fictional Applicant F,99.93708801269531,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-06.pdf,en,label_above,monthly_income,True,"52,500",52500,"52,500",52500,99.94548797607422,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-06.pdf,en,label_above,monthly_expenses,True,"25,000",25000,"25,000",25000,99.88042449951172,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-06.pdf,en,label_above,loan_amount,True,"261,000",261000,"261,000",261000,99.92028045654297,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-06.pdf,en,label_above,loan_term,True,48 months,48,48 months,48,99.9353256225586,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-07.pdf,zh,aligned,application_id,True,T14-SYN-007,T14-SYN-007,T14-SYN-007,T14-SYN-007,93.70216369628906,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-07.pdf,zh,aligned,applicant_name,True,虛構測試員G,虛構測試員G,虛構測試員G,虛構測試員G,68.720703125,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-07.pdf,zh,aligned,monthly_income,True,"53,250",53250,"53,250",53250,86.72672271728516,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-07.pdf,zh,aligned,monthly_expenses,True,"25,500",25500,"25,500",25500,86.12882232666016,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-07.pdf,zh,aligned,loan_amount,True,"264,500",264500,"264,500",264500,78.15689086914062,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-07.pdf,zh,aligned,loan_term,True,36 個月,36,36 個月,36,87.28475952148438,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-08.pdf,en,aligned,application_id,True,T14-SYN-008,T14-SYN-008,T14-SYN-008,T14-SYN-008,99.96014404296875,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-08.pdf,en,aligned,applicant_name,True,Fictional Applicant H,Fictional Applicant H,Fictional Applicant H,Fictional Applicant H,98.86087799072266,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-08.pdf,en,aligned,monthly_income,True,"54,000",54000,"54,000",54000,99.92028045654297,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-08.pdf,en,aligned,monthly_expenses,True,"26,000",26000,"26,000",26000,99.92028045654297,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-08.pdf,en,aligned,loan_amount,True,"268,000",268000,"268,000",268000,99.88042449951172,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-08.pdf,en,aligned,loan_term,True,48 months,48,48 months,48,99.95525360107422,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-09.pdf,zh,currency,application_id,True,T14-SYN-009,T14-SYN-009,T14-SYN-009,T14-SYN-009,96.1535415649414,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-09.pdf,zh,currency,applicant_name,True,虛構測試員I,虛構測試員I,虚構測試員I,虚構測試員I,67.08585357666016,value_mismatch,NEEDS_REVIEW,PENDING_REVIEW
+team14-09.pdf,zh,currency,monthly_income,True,"新臺幣 54,750 元",54750,"新臺幣 54,750 元",54750,95.80496215820312,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-09.pdf,zh,currency,monthly_expenses,True,"NT$ 26,500",26500,"NT $26,500",26500,87.7024917602539,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-09.pdf,zh,currency,loan_amount,True,"271,500",271500,"271,500",271500,89.05850982666016,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-09.pdf,zh,currency,loan_term,True,3 年,36,3 年,36,95.97117614746094,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-10.pdf,en,currency,application_id,True,T14-SYN-010,T14-SYN-010,T14-SYN-010,T14-SYN-010,99.9867172241211,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-10.pdf,en,currency,applicant_name,True,Fictional Applicant J,Fictional Applicant J,Fictional Applicant J,Fictional Applicant J,99.3865966796875,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-10.pdf,en,currency,monthly_income,True,"TWD 55,500.00",55500,"TWD 55,500.00",55500,99.95018005371094,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-10.pdf,en,currency,monthly_expenses,True,"27,000",27000,"27,000",27000,99.96014404296875,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-10.pdf,en,currency,loan_amount,True,"NT$ 275,000",275000,"NT$ 275,000",275000,99.72128295898438,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-10.pdf,en,currency,loan_term,True,4 years,48,4 years,48,99.98027038574219,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-11.pdf,zh,missing_income,application_id,True,T14-SYN-011,T14-SYN-011,T14-SYN-011,T14-SYN-011,94.41963958740234,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-11.pdf,zh,missing_income,applicant_name,True,虛構測試員K,虛構測試員K,虛構測試員K,虛構測試員K,75.04783630371094,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-11.pdf,zh,missing_income,monthly_income,False,,,,,,correctly_absent,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-11.pdf,zh,missing_income,monthly_expenses,True,"27,500",27500,"27,500",27500,91.64939880371094,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-11.pdf,zh,missing_income,loan_amount,True,"278,500",278500,"278,500",278500,89.59661865234375,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-11.pdf,zh,missing_income,loan_term,True,36 個月,36,36 個月,36,95.30984497070312,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-12.pdf,en,missing_term,application_id,True,T14-SYN-012,T14-SYN-012,T14-SYN-012,T14-SYN-012,99.94685363769531,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-12.pdf,en,missing_term,applicant_name,True,Fictional Applicant L,Fictional Applicant L,Fictional Applicant L,Fictional Applicant L,99.96826934814453,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-12.pdf,en,missing_term,monthly_income,True,"57,000",57000,"57,000",57000,99.97342681884766,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-12.pdf,en,missing_term,monthly_expenses,True,"28,000",28000,"28,000",28000,99.96014404296875,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-12.pdf,en,missing_term,loan_amount,True,"282,000",282000,"282,000",282000,99.97342681884766,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-12.pdf,en,missing_term,loan_term,False,,,,,,correctly_absent,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-13.pdf,zh,missing_name,application_id,True,T14-SYN-013,T14-SYN-013,T14-SYN-013,T14-SYN-013,96.1535415649414,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-13.pdf,zh,missing_name,applicant_name,False,,,,,,correctly_absent,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-13.pdf,zh,missing_name,monthly_income,True,"57,750",57750,"57,750",57750,91.43016052246094,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-13.pdf,zh,missing_name,monthly_expenses,True,"28,500",28500,"28,500",28500,91.60953521728516,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-13.pdf,zh,missing_name,loan_amount,True,"285,500",285500,"285,500",285500,89.63648223876953,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-13.pdf,zh,missing_name,loan_term,True,36 個月,36,36 個月,36,95.30984497070312,correct,NEEDS_SUPPLEMENT,NEEDS_SUPPLEMENT
+team14-14.pdf,en,bad_amount,application_id,True,T14-SYN-014,T14-SYN-014,T14-SYN-014,T14-SYN-014,99.96014404296875,correct,PENDING_REVIEW,NEEDS_REVIEW
+team14-14.pdf,en,bad_amount,applicant_name,True,Fictional Applicant N,Fictional Applicant N,Fictional Applicant N,Fictional Applicant N,99.998046875,correct,PENDING_REVIEW,NEEDS_REVIEW
+team14-14.pdf,en,bad_amount,monthly_income,True,"58,500",58500,"58,500",58500,99.97342681884766,correct,PENDING_REVIEW,NEEDS_REVIEW
+team14-14.pdf,en,bad_amount,monthly_expenses,True,"29,000",29000,"29,000",29000,99.93356323242188,correct,PENDING_REVIEW,NEEDS_REVIEW
+team14-14.pdf,en,bad_amount,loan_amount,True,"NT$ 3O0,000",,"NT$ 300,000",300000,99.67922973632812,unparseable_or_mismatch,PENDING_REVIEW,NEEDS_REVIEW
+team14-14.pdf,en,bad_amount,loan_term,True,48 months,48,48 months,48,99.96014404296875,correct,PENDING_REVIEW,NEEDS_REVIEW
+team14-15.pdf,zh,expense_over_income,application_id,True,T14-SYN-015,T14-SYN-015,T14-SYN-015,T14-SYN-015,96.13360595703125,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-15.pdf,zh,expense_over_income,applicant_name,True,虛構測試員O,虛構測試員O,虛構測試員O,虛構測試員O,76.44292449951172,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-15.pdf,zh,expense_over_income,monthly_income,True,"59,250",59250,"59,250",59250,91.74903869628906,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-15.pdf,zh,expense_over_income,monthly_expenses,True,"76,000",76000,"76,000",76000,92.94483947753906,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-15.pdf,zh,expense_over_income,loan_amount,True,"292,500",292500,"292,500",292500,89.79591369628906,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-15.pdf,zh,expense_over_income,loan_term,True,36 個月,36,36 個月,36,96.00074005126953,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-16.pdf,en,principal_over_budget,application_id,True,T14-SYN-016,T14-SYN-016,T14-SYN-016,T14-SYN-016,99.94685363769531,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-16.pdf,en,principal_over_budget,applicant_name,True,Fictional Applicant P,Fictional Applicant P,Fictional Applicant P,Fictional Applicant P,99.91442108154297,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-16.pdf,en,principal_over_budget,monthly_income,True,"60,000",60000,"60,000",60000,99.88042449951172,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-16.pdf,en,principal_over_budget,monthly_expenses,True,"30,000",30000,"30,000",30000,99.84056091308594,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-16.pdf,en,principal_over_budget,loan_amount,True,"2,000,000",2000000,"2,000,000",2000000,99.96014404296875,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-16.pdf,en,principal_over_budget,loan_term,True,48 months,48,48 months,48,99.96766662597656,correct,NEEDS_REVIEW,NEEDS_REVIEW
+team14-17.pdf,zh,low_resolution,application_id,True,T14-SYN-017,T14-SYN-017,T14-SYN-017,T14-SYN-017,98.02694702148438,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-17.pdf,zh,low_resolution,applicant_name,True,虛構測試員Q,虛構測試員Q,虚構測試員Q,虚構測試員Q,76.34327697753906,value_mismatch,NEEDS_REVIEW,PENDING_REVIEW
+team14-17.pdf,zh,low_resolution,monthly_income,True,"60,750",60750,"60,750",60750,96.21332550048828,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-17.pdf,zh,low_resolution,monthly_expenses,True,"30,500",30500,"30,500",30500,92.50637817382812,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-17.pdf,zh,low_resolution,loan_amount,True,"299,500",299500,"299,500",299500,88.54033660888672,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-17.pdf,zh,low_resolution,loan_term,True,36 個月,36,36 個月,36,96.97066497802734,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-18.pdf,en,low_resolution,application_id,True,T14-SYN-018,T14-SYN-018,T14-SYN-018,T14-SYN-018,99.73426818847656,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-18.pdf,en,low_resolution,applicant_name,True,Fictional Applicant R,Fictional Applicant R,Fictional Applicant R,Fictional Applicant R,96.30313873291016,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-18.pdf,en,low_resolution,monthly_income,True,"61,500",61500,"61,500",61500,99.20280456542969,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-18.pdf,en,low_resolution,monthly_expenses,True,"31,000",31000,"31,000",31000,99.65454864501953,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-18.pdf,en,low_resolution,loan_amount,True,"303,000",303000,"303,000",303000,99.17623138427734,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-18.pdf,en,low_resolution,loan_term,True,48 months,48,48 months,48,99.67115783691406,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-19.pdf,zh,blurred,application_id,True,T14-SYN-019,T14-SYN-019,T14-SYN-019,T14-SYN-019,97.82765197753906,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-19.pdf,zh,blurred,applicant_name,True,虛構測試員S,虛構測試員S,虛構測試員S,虛構測試員S,78.515625,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-19.pdf,zh,blurred,monthly_income,True,"62,250",62250,"62,250",62250,93.30357360839844,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-19.pdf,zh,blurred,monthly_expenses,True,"31,500",31500,"31,500",31500,91.33051300048828,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-19.pdf,zh,blurred,loan_amount,True,"306,500",306500,"306,500",306500,92.1875,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-19.pdf,zh,blurred,loan_term,True,36 個月,36,36 個月,36,96.67835998535156,correct,NEEDS_REVIEW,PENDING_REVIEW
+team14-20.pdf,en,blurred,application_id,True,T14-SYN-020,T14-SYN-020,T14-SYN-020,T14-SYN-020,99.9867172241211,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-20.pdf,en,blurred,applicant_name,True,Fictional Applicant T,Fictional Applicant T,Fictional Applicant T,Fictional Applicant T,99.95264434814453,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-20.pdf,en,blurred,monthly_income,True,"63,000",63000,"63,000",63000,99.84056091308594,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-20.pdf,en,blurred,monthly_expenses,True,"32,000",32000,"32,000",32000,99.90699005126953,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-20.pdf,en,blurred,loan_amount,True,"310,000",310000,"310,000",310000,99.78741455078125,correct,PENDING_REVIEW,PENDING_REVIEW
+team14-20.pdf,en,blurred,loan_term,True,48 months,48,48 months,48,99.95281982421875,correct,PENDING_REVIEW,PENDING_REVIEW

@@ -1,5 +1,24 @@
 # 金融上雲實務｜第 14 組數位申貸專題
 
+## 期末交付｜Sprint 4
+
+AWS Academy 北維吉尼亞（`us-east-1`）使用合成文件驗證 S3 事件觸發 Lambda、Textract 辨識與分流。人工登記補件後，已從 S3 讀回稽核結果並核對 ETag。
+
+- [重現步驟](automation/README.md) · [部署與驗收紀錄](AWS_DEPLOYMENT_REPORT.md) · [2 分鐘實機 Demo](https://www.youtube.com/watch?v=XQO2XW8e4jk)
+- 20 份合成 PDF 由 DetectDocumentText 與 LAYOUT 各處理 20／20 件，兩者皆辨識正確 114／117 個有值欄位（97.44%）。[Detect 逐欄結果](ocr-evaluation/results/parser-replay/field-comparison.csv) · [LAYOUT 逐欄結果](ocr-evaluation/results/layout-live/field-comparison.csv)
+- 期末估價為 US$1.56／月、US$18.72／年。 [用量與估價](cost/AUTOMATION_COST.md)
+- AWS 跨文件收入比對、補件後重新觸發、同檔重送的 AWS 驗收及 G3 交接仍待確認。
+
+下文保留期中 MVP 的實作與驗收紀錄。期中操作另見 [MVP 重現步驟](MVP_REPRODUCE.md)。
+
+## Sprint 3｜AWS 繁中 OCR 修正
+
+2026 年 12 月 8 日在 AWS Academy `us-east-1` 使用 `DetectDocumentText`，原始英文單頁及繁中試件逐欄核對均為 6／6。20 份合成文件全數取得 API 回應，首輪欄位正確率為 91.45%（107／117）。修正雙欄座標配對與金額格式後，同一批回應離線重算為 97.44%（114／117）。
+
+Sprint 3 程式為 `ocr_v2.py`，`app.py` 提供原始 `FORMS` MVP 重現。AWS 指令、低信心覆核、補件分流、評估分工與結果詳見 [Sprint 3 技術修正](SPRINT3_OCR_IMPROVEMENT.md)。 [AWS 架構圖](architecture/sprint3-aws.png)
+
+後續已完成 20 份 LAYOUT 比較，以及 S3 自動觸發、Lambda、人工覆核與稽核驗收。 [AWS 部署報告](AWS_DEPLOYMENT_REPORT.md) · [部署架構圖](architecture/team14-aws-deployed.png)
+
 ## 1. 專題介紹
 
 ### 專題名稱
@@ -371,6 +390,8 @@ DynamoDB verification: PASS
 ---
 
 ## 7. 模擬資料與 EDA 分析
+
+本節保存期中 EDA 紀錄。Sprint 3 評估改用 [20 份合成文件](ocr-evaluation/documents/)、[標準答案](ocr-evaluation/ground_truth.json) 與 [AWS 逐欄結果](ocr-evaluation/results/detect-baseline/field-comparison.csv)。
 
 ### 資料來源
 

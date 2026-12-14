@@ -1,5 +1,11 @@
 # 第 14 組｜Scrum 期中進度與證據整理
 
+## 期末補充｜2026 年 12 月 3 日至 13 日
+
+GitHub Projects Insights 的 `is:issue` 篩選顯示，這 11 天每日均為 2 件 Open。看板 8 則 Issue 中 6 件已結案，另有 EDA 與成本風險文件待整合。這段歷史對應期末簡報第 16 頁。
+
+[Insights](https://github.com/users/a960826153-spec/projects/1/insights) · [EDA #10](https://github.com/a960826153-spec/-/issues/10) · [成本與風險 #12](https://github.com/a960826153-spec/-/issues/12)
+
 ## 1. 專題資訊
 
 - 課程：金融上雲實務

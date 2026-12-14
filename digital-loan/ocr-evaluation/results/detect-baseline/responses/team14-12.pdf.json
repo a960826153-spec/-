@@ -1,0 +1,184 @@
+{
+  "api_success": true,
+  "mode": "detect",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-12.pdf",
+  "elapsed_ms": 834.42,
+  "request_id": "7c120b96-2dd1-4490-a740-3cee65b3b4b3",
+  "model_version": "1.0",
+  "line_count": 12,
+  "lines": [
+    {
+      "order": 1,
+      "text": "Synthetic Loan Application",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.08726061880588531,
+      "left": 0.10246823728084564
+    },
+    {
+      "order": 2,
+      "text": "Team 14",
+      "confidence": 99.84056091308594,
+      "page": 1,
+      "top": 0.14518515765666962,
+      "left": 0.10045580565929413
+    },
+    {
+      "order": 3,
+      "text": "I",
+      "confidence": 44.255123138427734,
+      "page": 1,
+      "top": 0.14461727440357208,
+      "left": 0.18769608438014984
+    },
+    {
+      "order": 4,
+      "text": "OCR fixture only",
+      "confidence": 99.97342681884766,
+      "page": 1,
+      "top": 0.144547238945961,
+      "left": 0.19740030169487
+    },
+    {
+      "order": 5,
+      "text": "Application ID: T14-SYN-012",
+      "confidence": 99.94685363769531,
+      "page": 1,
+      "top": 0.22780025005340576,
+      "left": 0.1009053960442543
+    },
+    {
+      "order": 6,
+      "text": "Applicant Name: Fictional Applicant L",
+      "confidence": 99.96826934814453,
+      "page": 1,
+      "top": 0.28577080368995667,
+      "left": 0.10073535889387131
+    },
+    {
+      "order": 7,
+      "text": "Monthly Income: 57,000",
+      "confidence": 99.97342681884766,
+      "page": 1,
+      "top": 0.3441832661628723,
+      "left": 0.10285286605358124
+    },
+    {
+      "order": 8,
+      "text": "Monthly Expenses: 28,000",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.4021618664264679,
+      "left": 0.10291411727666855
+    },
+    {
+      "order": 9,
+      "text": "Loan Amount: 282,000",
+      "confidence": 99.97342681884766,
+      "page": 1,
+      "top": 0.4607241749763489,
+      "left": 0.1027841791510582
+    },
+    {
+      "order": 10,
+      "text": "Fictional data",
+      "confidence": 99.90563201904297,
+      "page": 1,
+      "top": 0.9056988954544067,
+      "left": 0.1019955575466156
+    },
+    {
+      "order": 11,
+      "text": "I",
+      "confidence": 42.861228942871094,
+      "page": 1,
+      "top": 0.9057715535163879,
+      "left": 0.22270254790782928
+    },
+    {
+      "order": 12,
+      "text": "No real customer information",
+      "confidence": 99.97010040283203,
+      "page": 1,
+      "top": 0.9057381749153137,
+      "left": 0.2318485677242279
+    }
+  ],
+  "parse_line_order": [
+    1,
+    3,
+    4,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "result": {
+    "status": "NEEDS_SUPPLEMENT",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-012",
+        "value": "T14-SYN-012",
+        "confidence": 99.94685363769531,
+        "sources": [
+          5
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "Fictional Applicant L",
+        "value": "Fictional Applicant L",
+        "confidence": 99.96826934814453,
+        "sources": [
+          6
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "57,000",
+        "value": "57000",
+        "confidence": 99.97342681884766,
+        "sources": [
+          7
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "28,000",
+        "value": "28000",
+        "confidence": 99.96014404296875,
+        "sources": [
+          8
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "282,000",
+        "value": "282000",
+        "confidence": 99.97342681884766,
+        "sources": [
+          9
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": null,
+        "value": null,
+        "confidence": null,
+        "sources": []
+      }
+    },
+    "issues": [
+      {
+        "code": "missing_field",
+        "field": "loan_term"
+      }
+    ]
+  }
+}

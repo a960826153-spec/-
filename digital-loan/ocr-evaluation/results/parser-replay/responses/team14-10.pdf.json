@@ -1,0 +1,173 @@
+{
+  "api_success": true,
+  "mode": "detect",
+  "bucket": "fincloud-loan-team14-2026",
+  "key": "raw/sprint3-synthetic/20261208T070459Z-3c824bf8/team14-10.pdf",
+  "elapsed_ms": 963.58,
+  "request_id": "e263e3f4-5ac3-43d1-85f4-b974f4b99c57",
+  "model_version": "1.0",
+  "line_count": 11,
+  "lines": [
+    {
+      "order": 1,
+      "text": "Synthetic Loan Application",
+      "confidence": 100.0,
+      "page": 1,
+      "top": 0.08727868646383286,
+      "left": 0.10233558714389801
+    },
+    {
+      "order": 2,
+      "text": "Team 14",
+      "confidence": 99.86048889160156,
+      "page": 1,
+      "top": 0.1452224999666214,
+      "left": 0.10045081377029419
+    },
+    {
+      "order": 3,
+      "text": "I",
+      "confidence": 68.85214233398438,
+      "page": 1,
+      "top": 0.1444942057132721,
+      "left": 0.18765659630298615
+    },
+    {
+      "order": 4,
+      "text": "OCR fixture only",
+      "confidence": 99.97017669677734,
+      "page": 1,
+      "top": 0.14450161159038544,
+      "left": 0.19731923937797546
+    },
+    {
+      "order": 5,
+      "text": "Application ID: T14-SYN-010",
+      "confidence": 99.9867172241211,
+      "page": 1,
+      "top": 0.22760795056819916,
+      "left": 0.10078250616788864
+    },
+    {
+      "order": 6,
+      "text": "Applicant Name: Fictional Applicant J",
+      "confidence": 99.3865966796875,
+      "page": 1,
+      "top": 0.2859133183956146,
+      "left": 0.10071881860494614
+    },
+    {
+      "order": 7,
+      "text": "Monthly Income: TWD 55,500.00",
+      "confidence": 99.95018005371094,
+      "page": 1,
+      "top": 0.34422484040260315,
+      "left": 0.10281375795602798
+    },
+    {
+      "order": 8,
+      "text": "Monthly Expenses: 27,000",
+      "confidence": 99.96014404296875,
+      "page": 1,
+      "top": 0.4022979736328125,
+      "left": 0.1027238592505455
+    },
+    {
+      "order": 9,
+      "text": "Loan Amount: NT$ 275,000",
+      "confidence": 99.72128295898438,
+      "page": 1,
+      "top": 0.45981696248054504,
+      "left": 0.1027337834239006
+    },
+    {
+      "order": 10,
+      "text": "Loan Term: 4 years",
+      "confidence": 99.98027038574219,
+      "page": 1,
+      "top": 0.5193229913711548,
+      "left": 0.1028078943490982
+    },
+    {
+      "order": 11,
+      "text": "Fictional data I No real customer information",
+      "confidence": 92.06525421142578,
+      "page": 1,
+      "top": 0.9055307507514954,
+      "left": 0.10181840509176254
+    }
+  ],
+  "parse_line_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "result": {
+    "status": "PENDING_REVIEW",
+    "fields": {
+      "application_id": {
+        "raw": "T14-SYN-010",
+        "value": "T14-SYN-010",
+        "confidence": 99.9867172241211,
+        "sources": [
+          5
+        ],
+        "alternatives": []
+      },
+      "applicant_name": {
+        "raw": "Fictional Applicant J",
+        "value": "Fictional Applicant J",
+        "confidence": 99.3865966796875,
+        "sources": [
+          6
+        ],
+        "alternatives": []
+      },
+      "monthly_income": {
+        "raw": "TWD 55,500.00",
+        "value": "55500",
+        "confidence": 99.95018005371094,
+        "sources": [
+          7
+        ],
+        "alternatives": []
+      },
+      "monthly_expenses": {
+        "raw": "27,000",
+        "value": "27000",
+        "confidence": 99.96014404296875,
+        "sources": [
+          8
+        ],
+        "alternatives": []
+      },
+      "loan_amount": {
+        "raw": "NT$ 275,000",
+        "value": "275000",
+        "confidence": 99.72128295898438,
+        "sources": [
+          9
+        ],
+        "alternatives": []
+      },
+      "loan_term": {
+        "raw": "4 years",
+        "value": 48,
+        "confidence": 99.98027038574219,
+        "sources": [
+          10
+        ],
+        "alternatives": []
+      }
+    },
+    "issues": []
+  }
+}
